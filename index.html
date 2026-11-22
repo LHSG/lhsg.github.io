@@ -118,6 +118,40 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 @keyframes lhsg-f63{0%{color:#4B4F58;box-shadow:inset 0 -2px 0 transparent}78.292%{color:#4B4F58;box-shadow:inset 0 -2px 0 transparent}78.333%{color:#111318;box-shadow:inset 0 -2px 0 var(--agent)}100%{color:#111318;box-shadow:inset 0 -2px 0 var(--agent)}}
 @keyframes lhsg-f64{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}
 @keyframes lhsg-f65{0%{transform:translateX(100%)}97.083%{transform:translateX(100%);animation-timing-function:cubic-bezier(0.65, 0, 0.35, 1)}100%{transform:none}}
+.how-stage{display:flex;flex-direction:column;gap:20px;padding:clamp(56px,8vw,104px) 0 0}
+.how-box{max-width:1200px;width:100%;margin:0 auto;box-sizing:border-box;padding:0 clamp(16px,4vw,40px)}
+.how-h{font-size:clamp(28px,3.8vw,48px)}
+.how-line{display:block;overflow:hidden}
+.how-line>span{display:block}
+.how-scene{position:relative;overflow:hidden;max-width:1200px;width:100%;margin:0 auto;box-sizing:border-box;padding:0 clamp(16px,4vw,40px);--p:clamp(264px,26vw,340px);--x0:max(28vw,calc(var(--p) / 2 + 16px))}
+.how-steps{position:relative;z-index:1;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.how-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.how-steps{grid-template-columns:minmax(0,1fr)}}
+.how-step{display:flex;flex-direction:column;min-width:0}
+.how-zone{position:relative;height:112px}
+.how-zone::before{content:"";position:absolute;left:0;right:0;top:62px;height:4px;background:#D9D4C8}
+.how-slot{position:absolute;left:50%;top:64px;width:44px;height:44px;margin:-22px 0 0 -22px;box-sizing:border-box;border-radius:12px;border:2px dashed #8D887B;background:#F4F1EA}
+.how-fill{position:absolute;top:-2px;right:-2px;bottom:-2px;left:-2px;border-radius:12px;background:var(--agent);display:flex;align-items:center;justify-content:center}
+.how-bar{position:absolute;left:50%;top:10px;width:16px;height:26px;margin-left:-8px;box-sizing:border-box;border-radius:8px;background:var(--gate);border:2px solid #111318}
+.how-stamp{position:absolute;left:50%;top:64px;width:44px;height:44px;margin:-22px 0 0 -22px;box-sizing:border-box;border-radius:12px;background:var(--gate);border:2px solid #111318;display:flex;align-items:center;justify-content:center}
+.how-card{position:relative;flex:1;background:#FFFFFF;border-radius:16px;padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.how-under{position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--agent);transform-origin:left;transform:scaleX(0)}
+.how-rail,.how-trail,.how-block,.how-ghost{display:none}
+.how-live .how-pin{--how-dist:3200px;height:calc(100vh - 60px + var(--how-dist));height:calc(100svh - 60px + var(--how-dist))}
+.how-live .how-stage{position:sticky;top:60px;box-sizing:border-box;height:calc(100vh - 60px);height:calc(100svh - 60px);justify-content:space-between;padding:clamp(16px,3.5vh,44px) 0 clamp(12px,2.5vh,28px)}
+.how-live .how-h{font-size:clamp(26px,min(3.8vw,5.6vh),48px)}
+.how-live .how-scene{max-width:none;padding:0}
+.how-live .how-steps{display:flex;gap:0;width:calc(var(--p) * 6);margin-left:calc(var(--x0) - var(--p) / 2);will-change:transform}
+.how-live .how-step{flex:0 0 var(--p);box-sizing:border-box}
+.how-live .how-card{margin:0 8px}
+.how-live .how-zone::before{display:none}
+.how-live .how-bar{height:96px}
+.how-live .how-rail{display:block;position:absolute;left:0;right:0;top:62px;height:4px;background:#D9D4C8}
+.how-live .how-trail{display:block;position:absolute;left:0;top:62px;width:var(--x0);height:4px;background:var(--agent)}
+.how-live .how-block,.how-live .how-ghost{display:block;position:absolute;z-index:2;left:calc(var(--x0) - 24px);top:40px;width:48px;height:48px;border-radius:13px;background:var(--agent)}
+.how-live .how-ghost{z-index:0;opacity:0}
+@media (max-width:720px){.how-live .how-pin{--how-dist:2600px}.how-live .how-lead{display:none}}
+@media (max-height:720px){.how-live .how-lead{display:none}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
 <script type="application/ld+json">
@@ -203,7 +237,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
    "about": {
     "@id": "https://www.lhsg.co.kr/#organization"
    },
-   "dateModified": "2026-11-18",
+   "dateModified": "2026-11-22",
    "primaryImageOfPage": {
     "@type": "ImageObject",
     "url": "https://www.lhsg.co.kr/og-ko.png",
@@ -408,7 +442,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 
 <section id="work" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static="" style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">01</span>맡길 수 있는 일</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">결과를 확인할 수 있는 일부터 맡깁니다.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">에이전트에게 무엇이든 맡기지는 않습니다. 결과가 맞는지 확인할 방법이 있는 일이 먼저입니다. 아래 세 가지가 그런 일입니다.</p>
@@ -455,139 +489,90 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 </div>
 </section>
 
-<section id="how" style="scroll-margin-top: 72px">
-<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<section id="how" class="how-still" style="scroll-margin-top: 72px">
+<div class="how-pin">
+<div class="how-stage">
+<div class="how-box lhsg-head" data-static="" style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">02</span>진행 방식</p>
-<h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">사람의 승인은 두 번, 나머지는 에이전트가 합니다.</h2>
-<p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">작업 하나는 여섯 단계를 지납니다. 사람의 승인이 필요한 곳은 시작하기 전과 적용하기 전, 두 곳입니다. 아래 예시에서 직접 승인해 보세요.</p>
+<h2 class="how-h" style="margin: 0; max-width: 900px; font-weight: 900; line-height: 1.25; letter-spacing: -0.03em"><span class="how-line"><span>사람의 승인은 두 번,</span></span> <span class="how-line"><span>나머지는 에이전트가 합니다.</span></span></h2>
+<p class="how-lead" style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">작업 하나는 여섯 단계를 지납니다. 사람의 승인이 필요한 곳은 시작하기 전과 적용하기 전, 두 곳입니다.</p>
 </div>
-<div id="how-sample" style="background: #FFFFFF; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<div style="padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 800; color: #4B4F58">예시 작업</p>
-<p style="margin: 0; font-size: 19px; font-weight: 800">문의 폼에 입력 검증 추가</p>
+<div class="how-scene" data-static="">
+<span class="how-rail" aria-hidden="true"></span>
+<span class="how-trail" aria-hidden="true"></span>
+<ol class="how-steps">
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">01</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">계획</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">무엇을 어떻게 바꿀지 계획서로 씁니다.</p>
+<span class="how-under" aria-hidden="true"></span>
 </div>
-<div class="lhsg-wide" aria-hidden="true" style="display: flex; align-items: center; gap: 0 16px; padding: 8px 24px; background: #EBE6DA">
-<span style="flex: 0 0 26px"></span>
-<span style="flex: 0 0 96px; font-size: 13px; font-weight: 800; color: #4B4F58">단계</span>
-<span style="flex: 0 0 80px; font-size: 13px; font-weight: 800; color: #4B4F58">담당</span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 13px; font-weight: 800; color: #4B4F58">하는 일</span>
-<span style="flex: 0 0 150px; text-align: right; font-size: 13px; font-weight: 800; color: #4B4F58">상태</span>
+</li>
+<li class="how-step" data-who="human">
+<div class="how-zone" aria-hidden="true"><span class="how-stamp"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #111318; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span><span class="how-bar"></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">02</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--gate); color: #111318">사람</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">범위 승인</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">계획을 읽고 맡길 범위를 승인합니다.</p>
 </div>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
-
-<li style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 12px 24px; border-top: 1px solid #D9D4C8; background: transparent; transition: background-color 280ms linear">
-<span style="flex: 0 0 26px; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">01</span>
-<span style="flex: 0 0 96px; font-size: 16px; font-weight: 500">계획</span>
-<span style="flex: 0 0 80px; display: flex"><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: #2447F0; color: #FFFFFF">에이전트</span></span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 15px; color: #4B4F58; text-wrap: pretty">무엇을 어떻게 바꿀지 계획서로 씁니다.</span>
-<span style="flex: 1 0 150px; min-height: 44px; display: flex; align-items: center; justify-content: flex-end; gap: 10px">
-
-
-<span style="font-size: 13px; color: #4B4F58">대기</span>
-
-
-
-
-</span>
-
 </li>
-
-<li style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 12px 24px; border-top: 1px solid #D9D4C8; background: transparent; transition: background-color 280ms linear">
-<span style="flex: 0 0 26px; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">02</span>
-<span style="flex: 0 0 96px; font-size: 16px; font-weight: 500">범위 승인</span>
-<span style="flex: 0 0 80px; display: flex"><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: #FFC400; color: #111318">사람</span></span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 15px; color: #4B4F58; text-wrap: pretty">계획을 읽고 맡길 범위를 승인합니다.</span>
-<span style="flex: 1 0 150px; min-height: 44px; display: flex; align-items: center; justify-content: flex-end; gap: 10px">
-
-
-<span style="font-size: 13px; color: #4B4F58">대기</span>
-
-
-<span aria-hidden="true" style="flex: 0 0 36px; height: 36px; box-sizing: border-box; border-radius: 10px; border: 2px dashed #A9A498; animation: none"></span>
-
-
-
-</span>
-
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">03</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">실행</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">원본과 분리된 환경에서 작업합니다.</p>
+<span class="how-under" aria-hidden="true"></span>
+</div>
 </li>
-
-<li style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 12px 24px; border-top: 1px solid #D9D4C8; background: transparent; transition: background-color 280ms linear">
-<span style="flex: 0 0 26px; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">03</span>
-<span style="flex: 0 0 96px; font-size: 16px; font-weight: 500">실행</span>
-<span style="flex: 0 0 80px; display: flex"><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: #2447F0; color: #FFFFFF">에이전트</span></span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 15px; color: #4B4F58; text-wrap: pretty">원본과 분리된 환경에서 작업합니다.</span>
-<span style="flex: 1 0 150px; min-height: 44px; display: flex; align-items: center; justify-content: flex-end; gap: 10px">
-
-
-<span style="font-size: 13px; color: #4B4F58">대기</span>
-
-
-
-
-</span>
-
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">04</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">검증</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">테스트와 실제 화면으로 확인하고, 다른 에이전트가 검토합니다.</p>
+<span class="how-under" aria-hidden="true"></span>
+</div>
 </li>
-
-<li style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 12px 24px; border-top: 1px solid #D9D4C8; background: transparent; transition: background-color 280ms linear">
-<span style="flex: 0 0 26px; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">04</span>
-<span style="flex: 0 0 96px; font-size: 16px; font-weight: 500">검증</span>
-<span style="flex: 0 0 80px; display: flex"><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: #2447F0; color: #FFFFFF">에이전트</span></span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 15px; color: #4B4F58; text-wrap: pretty">테스트와 실제 화면으로 확인하고, 다른 에이전트가 검토합니다.</span>
-<span style="flex: 1 0 150px; min-height: 44px; display: flex; align-items: center; justify-content: flex-end; gap: 10px">
-
-
-<span style="font-size: 13px; color: #4B4F58">대기</span>
-
-
-
-
-</span>
-
+<li class="how-step" data-who="human">
+<div class="how-zone" aria-hidden="true"><span class="how-stamp"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #111318; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span><span class="how-bar"></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">05</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--gate); color: #111318">사람</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">적용 승인</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">결과와 근거를 보고 적용을 승인합니다.</p>
+</div>
 </li>
-
-<li style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 12px 24px; border-top: 1px solid #D9D4C8; background: transparent; transition: background-color 280ms linear">
-<span style="flex: 0 0 26px; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">05</span>
-<span style="flex: 0 0 96px; font-size: 16px; font-weight: 500">적용 승인</span>
-<span style="flex: 0 0 80px; display: flex"><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: #FFC400; color: #111318">사람</span></span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 15px; color: #4B4F58; text-wrap: pretty">결과와 근거를 보고 적용을 승인합니다.</span>
-<span style="flex: 1 0 150px; min-height: 44px; display: flex; align-items: center; justify-content: flex-end; gap: 10px">
-
-
-<span style="font-size: 13px; color: #4B4F58">대기</span>
-
-
-<span aria-hidden="true" style="flex: 0 0 36px; height: 36px; box-sizing: border-box; border-radius: 10px; border: 2px dashed #A9A498; animation: none"></span>
-
-
-
-</span>
-
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">06</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">기록</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">한 일과 확인하지 못한 것을 남깁니다.</p>
+<span class="how-under" aria-hidden="true"></span>
+</div>
 </li>
-
-<li style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 12px 24px; border-top: 1px solid #D9D4C8; background: transparent; transition: background-color 280ms linear">
-<span style="flex: 0 0 26px; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">06</span>
-<span style="flex: 0 0 96px; font-size: 16px; font-weight: 500">기록</span>
-<span style="flex: 0 0 80px; display: flex"><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: #2447F0; color: #FFFFFF">에이전트</span></span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 15px; color: #4B4F58; text-wrap: pretty">한 일과 확인하지 못한 것을 남깁니다.</span>
-<span style="flex: 1 0 150px; min-height: 44px; display: flex; align-items: center; justify-content: flex-end; gap: 10px">
-
-
-<span style="font-size: 13px; color: #4B4F58">대기</span>
-
-
-
-
-</span>
-
-</li>
-
 </ol>
-<div style="padding: 14px 24px; border-top: 1px solid #D9D4C8; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; min-height: 76px; box-sizing: border-box">
-<p aria-live="polite" style="margin: 0; font-size: 15px; font-weight: 700; animation: lhsg-msg-a 360ms cubic-bezier(0.2, 0.7, 0.2, 1) both">예시 작업이 대기 중입니다.</p>
+<span class="how-ghost" aria-hidden="true"></span>
+<span class="how-ghost" aria-hidden="true"></span>
+<span class="how-block" aria-hidden="true"></span>
+</div>
+<div class="how-box" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 76px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 13px; font-weight: 800; color: #4B4F58">예시 작업 · 문의 폼에 입력 검증 추가</p>
+<p aria-live="polite" style="margin: 0; min-height: 1.5em; font-size: 17px; font-weight: 700; line-height: 1.5; text-wrap: pretty">작업 하나는 여섯 단계를 지나고, 사람이 누르는 버튼은 두 번입니다.</p>
 
 </div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+
+
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 800; color: #4B4F58">사람의 승인<span aria-hidden="true" style="flex: 0 0 28px; height: 28px; box-sizing: border-box; border-radius: 8px; border: 2px solid #111318; background: #FFC400; transition: background-color 200ms linear"></span><span aria-hidden="true" style="flex: 0 0 28px; height: 28px; box-sizing: border-box; border-radius: 8px; border: 2px solid #111318; background: #FFC400; transition: background-color 200ms linear"></span><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 15px; font-weight: 500; color: #111318">2 / 2</span></p>
 </div>
+</div>
+</div>
+</div>
+<div class="how-box" style="padding-top: 28px">
 <div style="border: 1px solid #D9D4C8; border-radius: 16px; padding: 20px 24px; display: flex; flex-direction: column; gap: 8px">
 <h3 style="margin: 0; font-size: 18px; font-weight: 800; display: flex; gap: 12px"><span style="flex: 0 0 18px; color: #4B4F58">문</span><span>에이전트가 틀리면 어떻게 되나요?</span></h3>
 <p style="margin: 0; font-size: 16px; display: flex; gap: 12px; text-wrap: pretty"><span style="flex: 0 0 18px; font-weight: 800; color: #4B4F58">답</span><span>틀릴 수 있다고 보고 흐름을 짭니다. 작업은 원본과 분리된 환경에서 하고, 검증을 통과하지 못한 결과는 적용하지 않으며, 적용하기 전에 사람이 승인합니다.</span></p>
@@ -595,9 +580,10 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 </div>
 </section>
 
+
 <section id="build" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static="" style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">03</span>만든 것</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">권하기 전에 직접 만들어 씁니다.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">LHSG의 AX는 직접 만든 것에서 출발합니다. 에이전트가 일하는 체계인 Agentic System을 만들고, 그 체계로 제품을 만듭니다.</p>
@@ -686,7 +672,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 
 <section id="company" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static="" style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">04</span>회사</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">2008년부터 소프트웨어를 만들어 온 회사입니다.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">클라우드 스토리지와 빅데이터 플랫폼에서 시작해 방송·통신 셋톱박스와 스마트 TV 화면, 모바일 앱, 기업 시스템을 만들어 왔습니다. 기술이 바뀔 때마다 직접 만들어 보며 익혔고, 지금은 AI 에이전트와 함께 일합니다.</p>
@@ -727,7 +713,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 <section id="contact" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0">
 <div style="background: var(--gate); border-radius: 24px; padding: clamp(28px, 5vw, 64px); display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static="" style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: #111318; border-radius: 6px; padding: 2px 8px">05</span>문의</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">맡기고 싶은 일을 메일로 알려 주세요.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; font-weight: 500; text-wrap: pretty">아래 세 가지를 적어 주시면 맡길 범위와 확인 방법부터 함께 정리합니다.</p>
@@ -880,7 +866,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 
 <section id="work" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">01</span>맡길 수 있는 일</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">결과를 확인할 수 있는 일부터 맡깁니다.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">에이전트에게 무엇이든 맡기지는 않습니다. 결과가 맞는지 확인할 방법이 있는 일이 먼저입니다. 아래 세 가지가 그런 일입니다.</p>
@@ -927,63 +913,96 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 </div>
 </section>
 
-<section id="how" style="scroll-margin-top: 72px">
-<div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<section id="how" class="{{ howClass }}" style="scroll-margin-top: 72px">
+<div class="how-pin">
+<div class="how-stage">
+<div class="how-box lhsg-head" data-static style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">02</span>진행 방식</p>
-<h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">사람의 승인은 두 번, 나머지는 에이전트가 합니다.</h2>
-<p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">작업 하나는 여섯 단계를 지납니다. 사람의 승인이 필요한 곳은 시작하기 전과 적용하기 전, 두 곳입니다. 아래 예시에서 직접 승인해 보세요.</p>
+<h2 class="how-h" style="margin: 0; max-width: 900px; font-weight: 900; line-height: 1.25; letter-spacing: -0.03em"><span class="how-line"><span>사람의 승인은 두 번,</span></span> <span class="how-line"><span>나머지는 에이전트가 합니다.</span></span></h2>
+<p class="how-lead" style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">작업 하나는 여섯 단계를 지납니다. 사람의 승인이 필요한 곳은 시작하기 전과 적용하기 전, 두 곳입니다.</p>
 </div>
-<div id="how-sample" style="background: #FFFFFF; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column">
-<div style="padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px">
-<p style="margin: 0; font-size: 13px; font-weight: 800; color: #4B4F58">예시 작업</p>
-<p style="margin: 0; font-size: 19px; font-weight: 800">문의 폼에 입력 검증 추가</p>
+<div class="how-scene" data-static>
+<span class="how-rail" aria-hidden="true"></span>
+<span class="how-trail" aria-hidden="true"></span>
+<ol class="how-steps">
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">01</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">계획</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">무엇을 어떻게 바꿀지 계획서로 씁니다.</p>
+<span class="how-under" aria-hidden="true"></span>
 </div>
-<div class="lhsg-wide" aria-hidden="true" style="display: flex; align-items: center; gap: 0 16px; padding: 8px 24px; background: #EBE6DA">
-<span style="flex: 0 0 26px"></span>
-<span style="flex: 0 0 96px; font-size: 13px; font-weight: 800; color: #4B4F58">단계</span>
-<span style="flex: 0 0 80px; font-size: 13px; font-weight: 800; color: #4B4F58">담당</span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 13px; font-weight: 800; color: #4B4F58">하는 일</span>
-<span style="flex: 0 0 150px; text-align: right; font-size: 13px; font-weight: 800; color: #4B4F58">상태</span>
-</div>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
-<sc-for list="{{ stages }}" as="s" hint-placeholder-count="6">
-<li style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 12px 24px; border-top: {{ s.rowBorder }}; background: {{ s.rowBg }}; transition: background-color 280ms linear">
-<span style="flex: 0 0 26px; font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">{{ s.num }}</span>
-<span style="flex: 0 0 96px; font-size: 16px; font-weight: {{ s.weight }}">{{ s.label }}</span>
-<span style="flex: 0 0 80px; display: flex"><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: {{ s.color }}; color: {{ s.onColor }}">{{ s.whoLabel }}</span></span>
-<span style="flex: 1 1 280px; min-width: 0; font-size: 15px; color: #4B4F58; text-wrap: pretty">{{ s.desc }}</span>
-<span style="flex: 1 0 150px; min-height: 44px; display: flex; align-items: center; justify-content: flex-end; gap: 10px">
-<sc-if value="{{ s.showCheck }}" hint-placeholder-val="{{ false }}">
-<svg aria-hidden="true" viewBox="0 0 16 16" width="18" height="18"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: var(--agent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16; animation: lhsg-tick 360ms cubic-bezier(0.65, 0, 0.35, 1) both"></path></svg>
-</sc-if>
-<sc-if value="{{ s.showText }}" hint-placeholder-val="{{ true }}">
-<span style="font-size: 13px; color: #4B4F58">{{ s.status }}</span>
-</sc-if>
-<sc-if value="{{ s.showSlot }}" hint-placeholder-val="{{ false }}">
-<span aria-hidden="true" style="flex: 0 0 36px; height: 36px; box-sizing: border-box; border-radius: 10px; border: 2px dashed {{ s.slotColor }}; animation: {{ s.slotAnim }}"></span>
-</sc-if>
-<sc-if value="{{ s.showButton }}" hint-placeholder-val="{{ false }}">
-<button type="button" onClick="{{ s.approve }}" style="font-family: inherit; font-size: 15px; font-weight: 800; color: #111318; background: var(--gate); border: 2px solid #111318; padding: 0 16px; min-height: 44px; border-radius: 999px; cursor: pointer; white-space: nowrap; view-transition-name: lhsg-seal; animation: lhsg-rise 360ms cubic-bezier(0.2, 0.7, 0.2, 1) both; animation-delay: 0ms">승인하기</button>
-</sc-if>
-<sc-if value="{{ s.showStamp }}" hint-placeholder-val="{{ false }}">
-<span style="font-size: 13px; font-weight: 800">승인</span>
-<span aria-hidden="true" style="flex: 0 0 36px; height: 36px; box-sizing: border-box; border-radius: 10px; background: var(--gate); border: 2px solid #111318; display: flex; align-items: center; justify-content: center; animation: {{ s.stampAnim }}; view-transition-name: {{ s.stampName }}"><svg viewBox="0 0 16 16" width="18" height="18"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #111318; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round"></path></svg></span>
-</sc-if>
-</span>
-<sc-if value="{{ s.working }}" hint-placeholder-val="{{ false }}">
-<span aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--agent); transform-origin: left; animation: {{ workAnim }}"></span>
-</sc-if>
 </li>
-</sc-for>
+<li class="how-step" data-who="human">
+<div class="how-zone" aria-hidden="true"><span class="how-stamp"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #111318; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span><span class="how-bar"></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">02</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--gate); color: #111318">사람</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">범위 승인</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">계획을 읽고 맡길 범위를 승인합니다.</p>
+</div>
+</li>
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">03</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">실행</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">원본과 분리된 환경에서 작업합니다.</p>
+<span class="how-under" aria-hidden="true"></span>
+</div>
+</li>
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">04</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">검증</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">테스트와 실제 화면으로 확인하고, 다른 에이전트가 검토합니다.</p>
+<span class="how-under" aria-hidden="true"></span>
+</div>
+</li>
+<li class="how-step" data-who="human">
+<div class="how-zone" aria-hidden="true"><span class="how-stamp"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #111318; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span><span class="how-bar"></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">05</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--gate); color: #111318">사람</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">적용 승인</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">결과와 근거를 보고 적용을 승인합니다.</p>
+</div>
+</li>
+<li class="how-step" data-who="agent">
+<div class="how-zone" aria-hidden="true"><span class="how-slot"><span class="how-fill"><svg viewBox="0 0 16 16" width="20" height="20"><path d="M3.5 8.5l3 3 6-6.5" style="fill: none; stroke: #FFFFFF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 16"></path></svg></span></span></div>
+<div class="how-card">
+<p style="margin: 0; display: flex; align-items: center; gap: 10px"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #4B4F58">06</span><span style="font-size: 13px; font-weight: 800; line-height: 1.6; padding: 0 8px; border-radius: 6px; background: var(--agent); color: #FFFFFF">에이전트</span></p>
+<h3 style="margin: 0; font-size: 20px; font-weight: 800; line-height: 1.4">기록</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4B4F58; text-wrap: pretty">한 일과 확인하지 못한 것을 남깁니다.</p>
+<span class="how-under" aria-hidden="true"></span>
+</div>
+</li>
 </ol>
-<div style="padding: 14px 24px; border-top: 1px solid #D9D4C8; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; min-height: 76px; box-sizing: border-box">
-<p aria-live="polite" style="margin: 0; font-size: 15px; font-weight: 700; animation: {{ msgAnim }}">{{ message }}</p>
-<sc-if value="{{ showRestart }}" hint-placeholder-val="{{ false }}">
-<button type="button" onClick="{{ restart }}" style="font-family: inherit; font-size: 15px; font-weight: 800; color: #111318; background: #FFFFFF; border: 2px solid #111318; padding: 0 18px; min-height: 44px; border-radius: 999px; cursor: pointer">처음부터 다시</button>
+<span class="how-ghost" aria-hidden="true"></span>
+<span class="how-ghost" aria-hidden="true"></span>
+<span class="how-block" aria-hidden="true"></span>
+</div>
+<div class="how-box" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; min-height: 76px">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
+<p style="margin: 0; font-size: 13px; font-weight: 800; color: #4B4F58">예시 작업 · 문의 폼에 입력 검증 추가</p>
+<p aria-live="polite" style="margin: 0; min-height: 1.5em; font-size: 17px; font-weight: 700; line-height: 1.5; text-wrap: pretty">{{ message }}</p>
+<sc-if value="{{ showHint }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #4B4F58"><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M8 2.5v10M3.5 8.5L8 13l4.5-4.5" style="fill: none; stroke: #4B4F58; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"></path></svg>스크롤하면 작업이 진행됩니다.</p>
 </sc-if>
 </div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<sc-if value="{{ showApprove }}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{ approve }}" style="font-family: inherit; font-size: 15px; font-weight: 800; color: #111318; border: 2px solid #111318; padding: 0 18px; min-height: 44px; border-radius: 999px; cursor: pointer; white-space: nowrap; background: var(--gate); animation: lhsg-rise 300ms cubic-bezier(0.2, 0.7, 0.2, 1) both">승인하기</button>
+</sc-if>
+<sc-if value="{{ showRestart }}" hint-placeholder-val="{{ false }}">
+<button type="button" onClick="{{ restart }}" style="font-family: inherit; font-size: 15px; font-weight: 800; color: #111318; border: 2px solid #111318; padding: 0 18px; min-height: 44px; border-radius: 999px; cursor: pointer; white-space: nowrap; background: #FFFFFF; animation: lhsg-rise 300ms cubic-bezier(0.2, 0.7, 0.2, 1) both">처음부터 다시</button>
+</sc-if>
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 800; color: #4B4F58">사람의 승인<span aria-hidden="true" style="flex: 0 0 28px; height: 28px; box-sizing: border-box; border-radius: 8px; border: 2px {{ c1Line }}; background: {{ c1Bg }}; transition: background-color 200ms linear"></span><span aria-hidden="true" style="flex: 0 0 28px; height: 28px; box-sizing: border-box; border-radius: 8px; border: 2px {{ c2Line }}; background: {{ c2Bg }}; transition: background-color 200ms linear"></span><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 15px; font-weight: 500; color: #111318">{{ approvals }} / 2</span></p>
 </div>
+</div>
+</div>
+</div>
+<div class="how-box" style="padding-top: 28px">
 <div style="border: 1px solid #D9D4C8; border-radius: 16px; padding: 20px 24px; display: flex; flex-direction: column; gap: 8px">
 <h3 style="margin: 0; font-size: 18px; font-weight: 800; display: flex; gap: 12px"><span style="flex: 0 0 18px; color: #4B4F58">문</span><span>에이전트가 틀리면 어떻게 되나요?</span></h3>
 <p style="margin: 0; font-size: 16px; display: flex; gap: 12px; text-wrap: pretty"><span style="flex: 0 0 18px; font-weight: 800; color: #4B4F58">답</span><span>틀릴 수 있다고 보고 흐름을 짭니다. 작업은 원본과 분리된 환경에서 하고, 검증을 통과하지 못한 결과는 적용하지 않으며, 적용하기 전에 사람이 승인합니다.</span></p>
@@ -991,9 +1010,10 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 </div>
 </section>
 
+
 <section id="build" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">03</span>만든 것</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">권하기 전에 직접 만들어 씁니다.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">LHSG의 AX는 직접 만든 것에서 출발합니다. 에이전트가 일하는 체계인 Agentic System을 만들고, 그 체계로 제품을 만듭니다.</p>
@@ -1082,7 +1102,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 
 <section id="company" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">04</span>회사</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">2008년부터 소프트웨어를 만들어 온 회사입니다.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; color: #4B4F58; text-wrap: pretty">클라우드 스토리지와 빅데이터 플랫폼에서 시작해 방송·통신 셋톱박스와 스마트 TV 화면, 모바일 앱, 기업 시스템을 만들어 왔습니다. 기술이 바뀔 때마다 직접 만들어 보며 익혔고, 지금은 AI 에이전트와 함께 일합니다.</p>
@@ -1123,7 +1143,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 <section id="contact" style="scroll-margin-top: 72px">
 <div style="max-width: 1200px; margin: 0 auto; box-sizing: border-box; padding: clamp(56px, 8vw, 104px) clamp(16px, 4vw, 40px) 0">
 <div style="background: var(--gate); border-radius: 24px; padding: clamp(28px, 5vw, 64px); display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 14px">
+<div class="lhsg-head" data-static style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: #111318; border-radius: 6px; padding: 2px 8px">05</span>문의</p>
 <h2 style="margin: 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 48px); font-weight: 900; line-height: 1.25; letter-spacing: -0.03em; text-wrap: balance">맡기고 싶은 일을 메일로 알려 주세요.</h2>
 <p style="margin: 0; max-width: 720px; font-size: 17px; font-weight: 500; text-wrap: pretty">아래 세 가지를 적어 주시면 맡길 범위와 확인 방법부터 함께 정리합니다.</p>
@@ -1155,9 +1175,11 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 
 </div>
 </script>
+<script src="/vendor/gsap.min.js"></script>
+<script src="/vendor/ScrollTrigger.min.js"></script>
 <script>
 (function () {
-/* Renders the page template: {{holes}}, <sc-for>, <sc-if>, on* handlers. Re-renders keep existing DOM nodes. */
+/* Renders the page template: {{holes}}, <sc-for>, <sc-if>, on* handlers. Re-renders keep existing DOM nodes and skip data-static subtrees. */
 function get(scope, path) {
   path = path.trim();
   if (path === 'true') return true;
@@ -1205,6 +1227,7 @@ function morph(o, n) {
   if (o.nodeType !== n.nodeType || o.nodeName !== n.nodeName) { wire(n); o.replaceWith(n); return; }
   if (o.nodeType === 3) { if (o.data !== n.data) o.data = n.data; return; }
   if (o.nodeType !== 1) return;
+  if (o.hasAttribute('data-static') && n.hasAttribute('data-static')) return;   // animated by GSAP: keep its inline styles
   Array.from(o.attributes).forEach(function (a) { if (!n.hasAttribute(a.name)) o.removeAttribute(a.name); });
   Array.from(n.attributes).forEach(function (a) { if (o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value); });
   if (n.__on) { Object.keys(n.__on).forEach(function (ev) { if (!(o.__on && ev in o.__on)) listen(o, ev); }); o.__on = n.__on; }
@@ -1215,104 +1238,195 @@ function DCLogic() {}
 
 class Component extends DCLogic {
 strings() {
-return {"agent": "에이전트", "human": "사람", "done": "완료", "working": "진행 중", "todo": "대기", "idle": "예시 작업이 대기 중입니다.", "stages": [{"label": "계획", "who": "agent", "desc": "무엇을 어떻게 바꿀지 계획서로 씁니다."}, {"label": "범위 승인", "who": "human", "desc": "계획을 읽고 맡길 범위를 승인합니다."}, {"label": "실행", "who": "agent", "desc": "원본과 분리된 환경에서 작업합니다."}, {"label": "검증", "who": "agent", "desc": "테스트와 실제 화면으로 확인하고, 다른 에이전트가 검토합니다."}, {"label": "적용 승인", "who": "human", "desc": "결과와 근거를 보고 적용을 승인합니다."}, {"label": "기록", "who": "agent", "desc": "한 일과 확인하지 못한 것을 남깁니다."}], "messages": ["에이전트가 계획서를 쓰고 있습니다.", "계획서가 준비됐습니다. 범위를 승인해 주세요.", "에이전트가 원본과 분리된 환경에서 작업하고 있습니다.", "에이전트가 테스트와 실제 화면으로 확인하고 있습니다.", "검증을 통과했습니다. 적용을 승인해 주세요.", "에이전트가 한 일과 확인하지 못한 것을 기록하고 있습니다.", "끝났습니다. 사람이 누른 버튼은 두 번입니다."], "play": "재생", "pause": "일시정지", "starts": [0, 4.6, 13.0, 18.8], "holds": [4.0, 12.5, 18.0, 23.1]};
+return {"messages": ["에이전트가 계획서를 쓰고 있습니다.", "계획서가 준비됐습니다. 범위를 승인해 주세요.", "에이전트가 원본과 분리된 환경에서 작업하고 있습니다.", "에이전트가 테스트와 실제 화면으로 확인하고 있습니다.", "검증을 통과했습니다. 적용을 승인해 주세요.", "에이전트가 한 일과 확인하지 못한 것을 기록하고 있습니다.", "끝났습니다. 사람이 누른 버튼은 두 번입니다."], "play": "재생", "pause": "일시정지", "starts": [0, 4.6, 13.0, 18.8], "holds": [4.0, 12.5, 18.0, 23.1], "summary": "작업 하나는 여섯 단계를 지나고, 사람이 누르는 버튼은 두 번입니다."};
 }
 componentDidMount() {
 const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 this._still = !!(mq && mq.matches);
-if (this._still) { this.setState({ at: 1 }); return; }
-const begin = () => {
-if (this._begun) return;
-this._begun = true;
-if (this._io) this._io.disconnect();
-this.setState({ at: 0 });
-this._timer = setTimeout(() => this.setState({ at: 1 }), 1900);
-};
-const box = document.getElementById('how-sample');
-if (!box || !('IntersectionObserver' in window)) { begin(); return; }
-this._io = new IntersectionObserver((es) => { if (es.some((x) => x.isIntersecting)) begin(); }, { threshold: 0.35 });
-this._io.observe(box);
+this._onResize = () => this._mode();
+window.addEventListener('resize', this._onResize);
+this._mode();
 }
 componentWillUnmount() {
-clearTimeout(this._timer);
-if (this._io) this._io.disconnect();
+window.removeEventListener('resize', this._onResize);
+this._teardown();
+}
+// The scroll scene runs only in a real window. A reduced-motion setting, a missing library, a very short
+// window, or the canvas overview (where the frame is as tall as the whole page) keeps the plain list.
+_canLive() {
+const h = window.innerHeight;
+return !this._still && !!window.gsap && !!window.ScrollTrigger && h >= 560 && h <= 1500;
+}
+_mode() {
+const want = this._canLive();
+const live = !!(this.state || {}).live;
+if (want === live) return;
+if (want) this.setState({ live: true, at: 0 }, () => this._setup());
+else { this._teardown(); this.setState({ live: false }); }
+}
+_sync(time) {
+const marks = this._marks || [0];
+let at = 0;
+for (let i = 0; i < marks.length; i++) { if (time >= marks[i] - 0.001) at = i; }
+if (at !== (this.state || {}).at) this.setState({ at: at });
+}
+_setup() {
+const gsap = window.gsap;
+const ST = window.ScrollTrigger;
+const root = document.getElementById('how');
+if (!root || this._tl) return;
+gsap.registerPlugin(ST);
+const all = (s) => Array.prototype.slice.call(root.querySelectorAll(s));
+const world = root.querySelector('.how-steps');
+const steps = all('.how-step');
+const cards = all('.how-card');
+const block = root.querySelector('.how-block');
+const ghosts = all('.how-ghost');
+const N = steps.length;
+const unit = 100 / N;
+const STOP = 48;
+const part = (i, s) => steps[i].querySelector(s);
+const human = (i) => steps[i].getAttribute('data-who') === 'human';
+const tint = (i) => (human(i) ? '#FFF1BF' : '#E3E8FF');
+
+// starting picture: block on the first station, every gate closed, nothing checked
+gsap.set(world, { xPercent: 0, x: 0 });
+gsap.set(cards, { opacity: 0.55, backgroundColor: '#FFFFFF' });
+gsap.set(cards[0], { opacity: 1, backgroundColor: tint(0) });
+gsap.set(all('.how-fill'), { scale: 0 });
+gsap.set(all('.how-fill path'), { strokeDashoffset: 16 });
+gsap.set(all('.how-bar'), { height: 96, opacity: 1 });
+gsap.set(all('.how-stamp'), { opacity: 0, scale: 1.6 });
+gsap.set(all('.how-under'), { scaleX: 0 });
+gsap.set(block, { rotation: 0, scaleX: 1, scaleY: 1 });
+gsap.set(ghosts, { opacity: 0, x: 0 });
+
+const tl = gsap.timeline({ paused: true, defaults: { ease: 'none' } });
+const marks = [0];
+const pass = {};
+let turn = 0;
+
+const move = (i) => {
+const t = tl.duration();
+tl.to(world, { xPercent: -unit * i, x: human(i) ? STOP : 0, duration: 1, ease: 'power1.inOut' }, t);
+tl.to(block, { scaleX: 1.14, scaleY: 0.9, duration: 0.3, ease: 'power1.out' }, t + 0.12);
+tl.to(block, { scaleX: 1, scaleY: 1, duration: 0.3, ease: 'power1.in' }, t + 0.62);
+ghosts.forEach((g, k) => {
+tl.to(g, { opacity: 0.45 - k * 0.2, x: -15 * (k + 1), duration: 0.3, ease: 'power1.out' }, t + 0.12);
+tl.to(g, { opacity: 0, x: 0, duration: 0.3, ease: 'power1.in' }, t + 0.62);
+});
+tl.to(cards[i - 1], { opacity: 0.7, backgroundColor: '#FFFFFF', duration: 0.3 }, t + 0.45);
+tl.to(cards[i], { opacity: 1, backgroundColor: tint(i), duration: 0.3 }, t + 0.45);
+};
+const work = (i, d) => {
+const t = tl.duration();
+turn += 90;
+tl.to(part(i, '.how-under'), { scaleX: 1, duration: d }, t);
+tl.to(block, { rotation: turn, duration: d, ease: 'power2.inOut' }, t);
+tl.to(part(i, '.how-fill'), { scale: 1, duration: 0.25, ease: 'back.out(2)' }, t + d);
+tl.to(part(i, '.how-fill path'), { strokeDashoffset: 0, duration: 0.25 }, t + d + 0.1);
+};
+const gate = (i) => {
+const t = tl.duration();
+const bar = part(i, '.how-bar');
+marks[i] = t;
+[0.35, 1, 0.35, 1].forEach((o, k) => { tl.to(bar, { opacity: o, duration: 0.2 }, t + k * 0.2); });
+tl.to(bar, { height: 26, duration: 0.3, ease: 'power2.inOut' }, t + 0.9);
+tl.to(part(i, '.how-stamp'), { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(1.6)' }, t + 0.95);
+marks[i + 1] = t + 0.95;
+pass[i] = t + 1.3;
+tl.to({}, { duration: 0.05 }, t + 1.3);
+};
+
+work(0, 1);
+move(1); gate(1);
+move(2); work(2, 1.2);
+marks[3] = tl.duration();
+move(3); work(3, 1.2);
+move(4); gate(4);
+move(5); work(5, 0.9);
+marks[6] = tl.duration();
+tl.to(block, { scaleX: 0, scaleY: 0, duration: 0.3, ease: 'power2.in' }, tl.duration());
+tl.to({}, { duration: 0.7 }, tl.duration());
+
+this._marks = marks;
+this._pass = pass;
+this._tl = tl;
+tl.eventCallback('onUpdate', () => this._sync(tl.time()));
+this._st = ST.create({ trigger: root.querySelector('.how-pin'), start: 'top 60px', end: 'bottom bottom', scrub: 0.5, animation: tl });
+
+// section heads rise once as they come into view; the 진행 방식 title comes up line by line
+this._rev = [];
+Array.prototype.slice.call(document.querySelectorAll('.lhsg-head')).forEach((h) => {
+const go = { trigger: h, start: 'top 85%', once: true };
+this._rev.push(gsap.from(Array.prototype.slice.call(h.children), { y: 26, opacity: 0, duration: 0.7, ease: 'power3.out', stagger: 0.09, scrollTrigger: go }));
+const lines = Array.prototype.slice.call(h.querySelectorAll('.how-line > span'));
+if (lines.length) this._rev.push(gsap.from(lines, { yPercent: 105, duration: 0.8, ease: 'power3.out', stagger: 0.12, scrollTrigger: go }));
+});
+this._clear = [world, block].concat(cards, ghosts, all('.how-fill'), all('.how-bar'), all('.how-stamp'), all('.how-under'));
+this._paths = all('.how-fill path');
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (this._st) ST.refresh(); });
+}
+_teardown() {
+const gsap = window.gsap;
+if (!gsap || !this._tl) return;
+if (this._st) this._st.kill();
+this._tl.kill();
+(this._rev || []).forEach((t) => {
+const kids = t.targets();
+if (t.scrollTrigger) t.scrollTrigger.kill();
+t.kill();
+gsap.set(kids, { clearProps: 'transform,opacity' });
+});
+gsap.set(this._clear, { clearProps: 'all' });
+gsap.set(this._paths, { clearProps: 'strokeDashoffset' });
+this._st = this._tl = this._rev = this._clear = this._paths = null;
 }
 renderVals() {
 const S = this.strings();
 const agent = this.props.agent ?? '#2447F0';
 const seal = this.props.seal ?? '#FFC400';
-const at = (this.state || {}).at ?? -1;
-const noPress = this._noPress || (this._noPress = {});
-const stepMs = this._still ? 400 : 1900;
-const go = (n) => this.setState({ at: n });
-const run = (seq) => {
-clearTimeout(this._timer);
-const step = (i) => {
-if (i >= seq.length) return;
-this._timer = setTimeout(() => { go(seq[i]); step(i + 1); }, stepMs);
-};
-step(0);
-};
-const change = (n, rest) => {
-if (this._still || !document.startViewTransition) { go(n); run(rest); return; }
-noPress[n - 1] = true;
-try {
-document.startViewTransition(() => new Promise((done) => { this.setState({ at: n }, done); setTimeout(done, 80); }));
-} catch (err) { noPress[n - 1] = false; go(n); }
-run(rest);
-};
+const state = this.state || {};
+const live = !!state.live;
+const at = live ? (state.at ?? 0) : 6;
+const approved = at > 4 ? 2 : (at > 1 ? 1 : 0);
+const jump = (y) => window.scrollTo({ top: Math.round(y), behavior: 'smooth' });
 const approve = () => {
-if (at === 1) change(2, [3, 4]);
-else if (at === 4) change(5, [6]);
+const st = this._st;
+const tl = this._tl;
+if (!st || !tl) return;
+const t = this._pass[at === 1 ? 1 : 4];
+jump(st.start + (st.end - st.start) * (t / tl.duration()) + 2);
 };
-const restart = () => { this._noPress = {}; go(0); run([1]); };
-const playing = (this.state || {}).playing ?? true;
+const restart = () => { if (this._st) jump(this._st.start); };
+const playing = state.playing ?? true;
 const film = () => { const el = document.getElementById('film-root'); return el && el.getAnimations ? el.getAnimations({ subtree: true }) : []; };
 const toggleFilm = () => { film().forEach((a) => { if (playing) a.pause(); else a.play(); }); this.setState({ playing: !playing }); };
 const seek = (i) => () => { const ms = (playing ? S.starts[i] : S.holds[i]) * 1000; film().forEach((a) => { a.currentTime = ms; }); };
-const stages = S.stages.map((s, i) => {
-const human = s.who === 'human';
-const st = i < at ? 'done' : (i === at ? 'now' : 'todo');
-return {
-num: String(i + 1).padStart(2, '0'),
-label: s.label,
-desc: s.desc,
-whoLabel: human ? S.human : S.agent,
-color: human ? seal : agent,
-onColor: human ? '#111318' : '#FFFFFF',
-weight: st === 'now' ? 700 : 500,
-rowBg: st === 'now' ? (human ? '#FFF1BF' : '#E3E8FF') : 'transparent',
-rowBorder: '1px solid #D9D4C8',
-status: st === 'done' ? S.done : (st === 'now' ? S.working : S.todo),
-showCheck: !human && st === 'done',
-showText: !human || st === 'todo',
-showSlot: human && st !== 'done',
-slotColor: st === 'now' ? '#111318' : '#A9A498',
-slotAnim: st === 'now' ? 'lhsg-slot 1800ms ease-in-out infinite' : 'none',
-showButton: human && st === 'now',
-showStamp: human && st === 'done',
-stampAnim: noPress[i] ? 'none' : 'lhsg-press 320ms linear(0, 0.72 30%, 1.04 58%, 0.99 80%, 1) both',
-stampName: noPress[i] && i === at - 1 ? 'lhsg-seal' : 'none',
-working: !human && st === 'now',
-approve: approve
-};
-});
+const on = 'solid #111318';
+const off = 'dashed #8D887B';
 return {
 agent: agent,
 seal: seal,
-stages: stages,
-workAnim: 'lhsg-work ' + stepMs + 'ms linear both',
-message: at < 0 ? S.idle : S.messages[at],
-msgAnim: 'lhsg-msg-' + (at % 2 ? 'a' : 'b') + ' 360ms cubic-bezier(0.2, 0.7, 0.2, 1) both',
-showRestart: at === 6,
+howClass: live ? 'how-live' : 'how-still',
+message: live ? S.messages[at] : S.summary,
+showHint: live && at === 0,
+showApprove: live && (at === 1 || at === 4),
+showRestart: live && at === 6,
+approvals: String(approved),
+c1Line: approved > 0 ? on : off,
+c1Bg: approved > 0 ? seal : 'transparent',
+c2Line: approved > 1 ? on : off,
+c2Bg: approved > 1 ? seal : 'transparent',
+approve: approve,
+restart: restart,
 showFilmControls: !this._still,
 playLabel: playing ? S.pause : S.play,
 toggleFilm: toggleFilm,
 seek0: seek(0),
 seek1: seek(1),
 seek2: seek(2),
-seek3: seek(3),
-restart: restart
+seek3: seek(3)
 };
 }
 }
