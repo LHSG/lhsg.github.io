@@ -4,7 +4,7 @@
 >
 > LHSG Inc. is an AI transformation (AX) company, founded in 2008. AI agents do the work and people sign off. It builds agentic systems, SaaS, games, and content.
 
-이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-11-22. The same facts follow in Korean, then in English.
+이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-11-23. The same facts follow in Korean, then in English.
 
 **회사**
 

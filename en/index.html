@@ -150,6 +150,8 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 .how-live .how-trail{display:block;position:absolute;left:0;top:62px;width:var(--x0);height:4px;background:var(--agent)}
 .how-live .how-block,.how-live .how-ghost{display:block;position:absolute;z-index:2;left:calc(var(--x0) - 24px);top:40px;width:48px;height:48px;border-radius:13px;background:var(--agent)}
 .how-live .how-ghost{z-index:0;opacity:0}
+@keyframes how-wait{from{box-shadow:0 0 0 0 rgba(17,19,24,.32)}to{box-shadow:0 0 0 12px rgba(17,19,24,0)}}
+.how-wait1 .how-step:nth-child(2) .how-bar,.how-wait4 .how-step:nth-child(5) .how-bar{animation:how-wait 1.2s ease-out infinite}
 @media (max-width:720px){.how-live .how-pin{--how-dist:2600px}.how-live .how-lead{display:none}}
 @media (max-height:720px){.how-live .how-lead{display:none}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
@@ -236,7 +238,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
    "about": {
     "@id": "https://www.lhsg.co.kr/#organization"
    },
-   "dateModified": "2026-11-22",
+   "dateModified": "2026-11-23",
    "primaryImageOfPage": {
     "@type": "ImageObject",
     "url": "https://www.lhsg.co.kr/og-en.png",
@@ -489,7 +491,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 </section>
 
 <section id="how" class="how-still" style="scroll-margin-top: 72px">
-<div class="how-pin">
+<div class="how-pin" style="--how-dist: 3200px">
 <div class="how-stage">
 <div class="how-box lhsg-head" data-static="" style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">02</span>How it works</p>
@@ -561,6 +563,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 2px">
 <p style="margin: 0; font-size: 13px; font-weight: 800; color: #4B4F58">Sample task · Add input validation to the contact form</p>
 <p aria-live="polite" style="margin: 0; min-height: 1.5em; font-size: 17px; font-weight: 700; line-height: 1.5; text-wrap: pretty">One task moves through six steps, and a person presses a button twice.</p>
+
 
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
@@ -913,7 +916,7 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 </section>
 
 <section id="how" class="{{ howClass }}" style="scroll-margin-top: 72px">
-<div class="how-pin">
+<div class="how-pin" style="--how-dist: {{ howDist }}">
 <div class="how-stage">
 <div class="how-box lhsg-head" data-static style="display: flex; flex-direction: column; gap: 14px">
 <p style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 800"><span style="font-family: 'IBM Plex Mono', 'Menlo', 'Consolas', monospace; font-size: 13px; font-weight: 500; color: #FFFFFF; background: var(--agent); border-radius: 6px; padding: 2px 8px">02</span>How it works</p>
@@ -988,10 +991,13 @@ nav a:target-current{box-shadow:inset 0 -3px 0 #111318}
 <sc-if value="{{ showHint }}" hint-placeholder-val="{{ false }}">
 <p style="margin: 0; display: flex; align-items: center; gap: 6px; font-size: 13px; color: #4B4F58"><svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M8 2.5v10M3.5 8.5L8 13l4.5-4.5" style="fill: none; stroke: #4B4F58; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round"></path></svg>Scroll to move the task along.</p>
 </sc-if>
+<sc-if value="{{ showWait }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; font-size: 13px; color: #4B4F58">The task waits here until you press Approve.</p>
+</sc-if>
 </div>
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
 <sc-if value="{{ showApprove }}" hint-placeholder-val="{{ false }}">
-<button type="button" onClick="{{ approve }}" style="font-family: inherit; font-size: 15px; font-weight: 800; color: #111318; border: 2px solid #111318; padding: 0 18px; min-height: 44px; border-radius: 999px; cursor: pointer; white-space: nowrap; background: var(--gate); animation: lhsg-rise 300ms cubic-bezier(0.2, 0.7, 0.2, 1) both">Approve</button>
+<button type="button" onClick="{{ approve }}" style="font-family: inherit; font-size: 15px; font-weight: 800; color: #111318; border: 2px solid #111318; padding: 0 18px; min-height: 44px; border-radius: 999px; cursor: pointer; white-space: nowrap; background: var(--gate); animation: lhsg-rise 300ms cubic-bezier(0.2, 0.7, 0.2, 1) both, how-wait 1.2s ease-out 500ms infinite">Approve</button>
 </sc-if>
 <sc-if value="{{ showRestart }}" hint-placeholder-val="{{ false }}">
 <button type="button" onClick="{{ restart }}" style="font-family: inherit; font-size: 15px; font-weight: 800; color: #111318; border: 2px solid #111318; padding: 0 18px; min-height: 44px; border-radius: 999px; cursor: pointer; white-space: nowrap; background: #FFFFFF; animation: lhsg-rise 300ms cubic-bezier(0.2, 0.7, 0.2, 1) both">Start over</button>
@@ -1239,10 +1245,14 @@ class Component extends DCLogic {
 strings() {
 return {"messages": ["The agent is writing the plan.", "The plan is ready. Please approve the scope.", "The agent is working in an environment separate from the original.", "The agent is checking with tests and on the real screen.", "Verification passed. Please approve applying it.", "The agent is recording what it did and what it could not verify.", "Done. A person pressed a button twice."], "play": "Play", "pause": "Pause", "starts": [0, 4.6, 13.0, 18.8], "holds": [4.0, 12.5, 18.0, 23.1], "summary": "One task moves through six steps, and a person presses a button twice."};
 }
+// the two steps where a person signs off (positions in the six-step list)
+gates() {
+return [1, 4];
+}
 componentDidMount() {
 const mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 this._still = !!(mq && mq.matches);
-this._onResize = () => this._mode();
+this._onResize = () => { this._mode(); this._fit(); };
 window.addEventListener('resize', this._onResize);
 this._mode();
 }
@@ -1265,9 +1275,78 @@ else { this._teardown(); this.setState({ live: false }); }
 }
 _sync(time) {
 const marks = this._marks || [0];
+const ok = this._ok || {};
 let at = 0;
 for (let i = 0; i < marks.length; i++) { if (time >= marks[i] - 0.001) at = i; }
-if (at !== (this.state || {}).at) this.setState({ at: at });
+// scrolling back above a gate closes it again: the approval has to be given anew
+this.gates().forEach((g) => { if (ok[g] && time < marks[g] - 0.001) ok[g] = false; });
+const n = this._count();
+const state = this.state || {};
+if (n !== state.ok) this._changed();
+if (at !== state.at || n !== state.ok) this.setState({ at: at, ok: n });
+}
+_count() {
+const ok = this._ok || {};
+return this.gates().reduce((n, g) => n + (ok[g] ? 1 : 0), 0);
+}
+// How far the scene may run: up to the first gate nobody has approved yet.
+_limit() {
+const ok = this._ok || {};
+const gates = this.gates();
+for (let k = 0; k < gates.length; k++) { if (!ok[gates[k]]) return this._hold[gates[k]]; }
+return this._tl.duration();
+}
+// Scroll distance the whole scene takes when both gates are open.
+_full() {
+return window.innerWidth <= 720 ? 2600 : 3200;
+}
+// Page position where the stage starts to stay on screen (it sticks 60px below the top).
+_start() {
+return this._pin.getBoundingClientRect().top + window.scrollY - 60;
+}
+// Where the scroll position puts the scene, in timeline seconds.
+_want() {
+const d = this._tl.duration();
+return Math.max(0, Math.min(d, (window.scrollY - this._start()) / this._full() * d));
+}
+// Length of the stretch during which the stage stays on screen. While a gate is closed the stretch ends
+// shortly after that gate, so a visitor who scrolls on without approving is not held on a frozen screen:
+// the stage leaves with the task still waiting. Each approval lengthens the stretch up to the next gate.
+_dist() {
+const full = this._full();
+if (!this._tl) return full;
+const d = this._tl.duration();
+const lim = this._limit();
+return lim >= d ? full : Math.min(full, Math.round(lim / d * full) + 440);
+}
+// The stretch changed length, so everything below it moved: let ScrollTrigger measure again once the
+// page has stopped scrolling (measuring in mid-scroll would cut a smooth scroll short).
+_changed() {
+this._pending = true;
+this._settle();
+}
+_settle() {
+clearTimeout(this._idle);
+this._idle = setTimeout(() => {
+this._pending = false;
+if (this._tl && window.ScrollTrigger) window.ScrollTrigger.refresh();
+}, 250);
+}
+_fit() {
+if (!this._tl) return;
+const full = this._full();
+if (full !== (this.state || {}).full) { this._changed(); this.setState({ full: full }); }
+this._drive();
+}
+// The scene follows the scroll position, but never past a closed gate. A long catch-up (after an approval
+// given further down) takes longer than a normal scroll step, so the steps in between stay readable.
+_drive() {
+const tl = this._tl;
+if (!tl) return;
+const target = Math.min(this._want(), this._limit());
+const far = Math.abs(target - tl.time());
+if (far < 0.0005) return;
+window.gsap.to(tl, { time: target, duration: Math.min(2.4, Math.max(0.5, far * 0.4)), ease: 'power2.out', overwrite: true });
 }
 _setup() {
 const gsap = window.gsap;
@@ -1275,6 +1354,7 @@ const ST = window.ScrollTrigger;
 const root = document.getElementById('how');
 if (!root || this._tl) return;
 gsap.registerPlugin(ST);
+this._pin = root.querySelector('.how-pin');
 const all = (s) => Array.prototype.slice.call(root.querySelectorAll(s));
 const world = root.querySelector('.how-steps');
 const steps = all('.how-step');
@@ -1303,6 +1383,7 @@ gsap.set(ghosts, { opacity: 0, x: 0 });
 const tl = gsap.timeline({ paused: true, defaults: { ease: 'none' } });
 const marks = [0];
 const pass = {};
+const hold = {};
 let turn = 0;
 
 const move = (i) => {
@@ -1330,6 +1411,7 @@ const t = tl.duration();
 const bar = part(i, '.how-bar');
 marks[i] = t;
 [0.35, 1, 0.35, 1].forEach((o, k) => { tl.to(bar, { opacity: o, duration: 0.2 }, t + k * 0.2); });
+hold[i] = t + 0.85;   // the bar has blinked and is still down: the scene waits here for the approval
 tl.to(bar, { height: 26, duration: 0.3, ease: 'power2.inOut' }, t + 0.9);
 tl.to(part(i, '.how-stamp'), { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(1.6)' }, t + 0.95);
 marks[i + 1] = t + 0.95;
@@ -1350,9 +1432,15 @@ tl.to({}, { duration: 0.7 }, tl.duration());
 
 this._marks = marks;
 this._pass = pass;
+this._hold = hold;
+this._ok = {};
 this._tl = tl;
 tl.eventCallback('onUpdate', () => this._sync(tl.time()));
-this._st = ST.create({ trigger: root.querySelector('.how-pin'), start: 'top 60px', end: 'bottom bottom', scrub: 0.5, animation: tl });
+this._onScroll = () => { this._drive(); if (this._pending) this._settle(); };
+window.addEventListener('scroll', this._onScroll, { passive: true });
+// render again now that the gate positions are known: the stretch ends shortly after the first gate
+this.setState({ ok: 0, full: this._full() });
+this._drive();
 
 // section heads rise once as they come into view; the 진행 방식 title comes up line by line
 this._rev = [];
@@ -1364,13 +1452,17 @@ if (lines.length) this._rev.push(gsap.from(lines, { yPercent: 105, duration: 0.8
 });
 this._clear = [world, block].concat(cards, ghosts, all('.how-fill'), all('.how-bar'), all('.how-stamp'), all('.how-under'));
 this._paths = all('.how-fill path');
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (this._st) ST.refresh(); });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (this._tl) { ST.refresh(); this._drive(); } });
 }
 _teardown() {
 const gsap = window.gsap;
 if (!gsap || !this._tl) return;
-if (this._st) this._st.kill();
+window.removeEventListener('scroll', this._onScroll);
+clearTimeout(this._idle);
+this._pending = false;
+gsap.killTweensOf(this._tl);
 this._tl.kill();
+this._ok = {};
 (this._rev || []).forEach((t) => {
 const kids = t.targets();
 if (t.scrollTrigger) t.scrollTrigger.kill();
@@ -1379,7 +1471,7 @@ gsap.set(kids, { clearProps: 'transform,opacity' });
 });
 gsap.set(this._clear, { clearProps: 'all' });
 gsap.set(this._paths, { clearProps: 'strokeDashoffset' });
-this._st = this._tl = this._rev = this._clear = this._paths = null;
+this._tl = this._rev = this._clear = this._paths = this._pin = null;
 }
 renderVals() {
 const S = this.strings();
@@ -1388,16 +1480,24 @@ const seal = this.props.seal ?? '#FFC400';
 const state = this.state || {};
 const live = !!state.live;
 const at = live ? (state.at ?? 0) : 6;
-const approved = at > 4 ? 2 : (at > 1 ? 1 : 0);
+const ok = this._ok || {};
+const approved = live ? this._count() : 2;
+// the gate the task is standing at, if it is still closed
+const gate = live && this.gates().indexOf(at) >= 0 && !ok[at] ? at : 0;
 const jump = (y) => window.scrollTo({ top: Math.round(y), behavior: 'smooth' });
+// Only this button opens a gate. If the page has not been scrolled past the gate yet, it also moves on
+// to just behind it; if it has, the scene catches up with the scroll position.
 const approve = () => {
-const st = this._st;
 const tl = this._tl;
-if (!st || !tl) return;
-const t = this._pass[at === 1 ? 1 : 4];
-jump(st.start + (st.end - st.start) * (t / tl.duration()) + 2);
+if (!tl || !gate) return;
+ok[gate] = true;
+this._changed();
+this.setState({ ok: this._count() });
+const t = this._pass[gate];
+if (this._want() < t) jump(this._start() + t / tl.duration() * this._full() + 2);
+this._drive();
 };
-const restart = () => { if (this._st) jump(this._st.start); };
+const restart = () => { if (this._tl) jump(this._start()); };
 const playing = state.playing ?? true;
 const film = () => { const el = document.getElementById('film-root'); return el && el.getAnimations ? el.getAnimations({ subtree: true }) : []; };
 const toggleFilm = () => { film().forEach((a) => { if (playing) a.pause(); else a.play(); }); this.setState({ playing: !playing }); };
@@ -1407,10 +1507,12 @@ const off = 'dashed #8D887B';
 return {
 agent: agent,
 seal: seal,
-howClass: live ? 'how-live' : 'how-still',
+howClass: live ? (gate ? 'how-live how-wait' + gate : 'how-live') : 'how-still',
+howDist: this._dist() + 'px',
 message: live ? S.messages[at] : S.summary,
 showHint: live && at === 0,
-showApprove: live && (at === 1 || at === 4),
+showWait: !!gate,
+showApprove: !!gate,
 showRestart: live && at === 6,
 approvals: String(approved),
 c1Line: approved > 0 ? on : off,
