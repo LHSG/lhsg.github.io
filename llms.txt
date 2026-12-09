@@ -48,7 +48,7 @@
 
 - SaaS (웹 서비스): 웹 서비스를 기획부터 운영까지 에이전트와 함께 만듭니다.
 - 게임 (AI 네이티브 게임): AI가 제작을 돕는 데 그치지 않고 게임의 핵심 장치가 됩니다. 등장인물이 스스로 판단하고 움직입니다.
-- 콘텐츠 (캐릭터 · 음성 · 글): 캐릭터 원화와 움직임, 음성, 글쓰기에 AI를 씁니다. 창작자가 원고와 설정을 관리하는 도구도 만듭니다.
+- 콘텐츠 (캐릭터 · 음성 · 글 · 노래 · 음악 · 동영상 · 만화): 캐릭터 원화와 움직임, 음성, 글쓰기, 노래와 음악, 동영상, 만화에 AI를 씁니다. 창작자가 원고와 설정을 관리하는 도구도 만듭니다.
 
 **자주 묻는 질문**
 
@@ -98,7 +98,7 @@
 
 - SaaS (Web services): We build web services with agents, from planning to operations.
 - Games (AI-native games): AI is a core mechanic, not only a production aid. Characters decide and act on their own.
-- Content (Characters · Voice · Writing): We use AI for character art and motion, voice, and writing. We also build tools for writers to manage manuscripts and settings.
+- Content (Characters · Voice · Writing · Songs · Music · Video · Comics): We use AI for character art and motion, voice, writing, songs and music, video, and comics. We also build tools for writers to manage manuscripts and settings.
 
 **Questions and answers**
 
