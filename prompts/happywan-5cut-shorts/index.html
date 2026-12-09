@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HappyWan 20초 5컷 한국어 쇼츠 원샷 프롬프트 &amp; 3대 잠금 공식 | LHSG</title>
+<meta name="description" content="참조 이미지 0장, 프롬프트 단 1회(105 HFC)로 한국어 대사·립싱크·5개 하드컷(오차 0.04초)·빗소리·우산 폴리 효과음을 한 번에 생성한 HappyWan 실증 프롬프트 전문과 연출 잠금 공식.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://www.lhsg.co.kr/prompts/happywan-5cut-shorts/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LHSG">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="편집 없이 1번에 한국어 드라마 5컷?! — HappyWan 원샷 프롬프트 전문 공개 | LHSG">
+<meta property="og:description" content="시댄스 2.5 대비 약 1/3 크레딧(105 HFC)으로 20초 5컷 한국어 쇼츠(「우산 하나」)를 한 번에 생성한 원본 프롬프트와 3대 잠금 공식·가짜 한글 간판 해결법.">
+<meta property="og:url" content="https://www.lhsg.co.kr/prompts/happywan-5cut-shorts/">
+<meta property="og:image" content="https://www.lhsg.co.kr/prompts/happywan-5cut-shorts/og.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="HappyWan 20초 5컷 한국어 쇼츠 원샷 실측 표지 — LHSG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Gothic+A1:wght@400;500;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F4F1EA;
+  --surface: #FFFFFF;
+  --code-bg: #111318;
+  --code-fg: #F4F6FB;
+  --ink: #111318;
+  --muted: #4B4F58;
+  --line: #D8D3C8;
+  --accent: #2447F0;
+  --accent-soft: #E8ECFE;
+  --ok: #0F7B55;
+  --warn-bg: #FFF5F5;
+  --warn-border: #E53E3E;
+  --warn-ink: #9B1C1C;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Gothic A1', -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 {
+  font-family: 'Archivo', 'Gothic A1', sans-serif;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  margin-block: 0 0.65rem;
+}
+p, li {
+  text-wrap: pretty;
+}
+a {
+  color: var(--ink);
+  text-underline-offset: 0.2em;
+  transition: color 150ms ease;
+}
+a:hover { color: var(--accent); }
+
+.topbar {
+  border-block-end: 1px solid var(--line);
+  background: rgba(244, 241, 234, 0.92);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 20;
+}
+.topbar-inner {
+  max-inline-size: 980px;
+  margin-inline: auto;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.brand {
+  font-family: 'Archivo', sans-serif;
+  font-weight: 900;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+.brand-badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+main {
+  max-inline-size: 980px;
+  margin-inline: auto;
+  padding: 2.5rem 1.25rem 4.5rem;
+}
+.eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-block-end: 0.6rem;
+}
+h1 {
+  font-size: clamp(1.75rem, 3.6vw, 2.65rem);
+  font-weight: 900;
+}
+.lead {
+  font-size: 1.06rem;
+  color: var(--muted);
+  margin-block: 0.75rem 1.75rem;
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.85rem;
+  margin-block-end: 2rem;
+}
+.spec-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1rem 1.1rem;
+}
+.spec-label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.76rem;
+  color: var(--muted);
+  margin-block-end: 0.25rem;
+}
+.spec-value {
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+.spec-sub {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-block-start: 0.15rem;
+}
+
+.prompt-panel {
+  background: var(--code-bg);
+  color: var(--code-fg);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(17, 19, 24, 0.14);
+  margin-block-end: 2.25rem;
+}
+.prompt-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.95rem 1.25rem;
+  background: #1A1E26;
+  border-block-end: 1px solid rgba(255, 255, 255, 0.1);
+}
+.prompt-meta {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.82rem;
+  color: #A7B0C0;
+}
+.copy {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.copy-button {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: var(--accent);
+  color: #FFFFFF;
+  font-family: 'Gothic A1', sans-serif;
+  font-weight: 800;
+  font-size: 0.92rem;
+  min-inline-size: 24px;
+  min-block-size: 40px;
+  padding: 0.5rem 1.05rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: background-color 150ms ease, transform 120ms ease;
+}
+.copy-button:hover { background: #1B39CC; }
+.copy-button:focus-visible {
+  outline: 3px solid #93C5FD;
+  outline-offset: 2px;
+}
+.copy-button[data-copied] {
+  background: var(--ok);
+  border-color: #34D399;
+}
+.copy-button[data-failed] {
+  background: #B91C1C;
+}
+.copy-button .icon-check { display: none; }
+.copy-button[data-copied] .icon-copy { display: none; }
+.copy-button[data-copied] .icon-check { display: inline; }
+
+.tip {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6EE7B7;
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+.copy-button[data-copied] + .tip,
+.copy-button[data-failed] + .tip {
+  opacity: 1;
+}
+.copy-button[data-failed] + .tip {
+  color: #FCA5A5;
+}
+@media (prefers-reduced-motion: reduce) {
+  .copy-button, .tip, a { transition: opacity 120ms linear; }
+}
+
+pre.prompt-code {
+  margin: 0;
+  padding: 1.4rem 1.35rem 1.6rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.89rem;
+  line-height: 1.72;
+  color: #E8ECF4;
+}
+
+.section-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.5rem 1.45rem;
+  margin-block-end: 1.35rem;
+}
+.section-card h2 {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+.rules-list {
+  margin: 0.75rem 0 0;
+  padding-inline-start: 1.25rem;
+}
+.rules-list li {
+  margin-block-end: 0.65rem;
+}
+.trap-box {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  border-radius: 16px;
+  padding: 1.35rem 1.45rem;
+  margin-block-end: 1.6rem;
+}
+.trap-box h2 {
+  color: var(--warn-ink);
+  font-size: 1.22rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+th, td {
+  text-align: start;
+  padding: 0.7rem 0.75rem;
+  border-block-end: 1px solid var(--line);
+}
+th {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+footer {
+  border-block-start: 1px solid var(--line);
+  padding: 1.75rem 1.25rem 2.5rem;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/">
+      <span>LHSG</span>
+      <span class="brand-badge">PROMPT ARCHIVE</span>
+    </a>
+    <nav class="nav-links" aria-label="주요 이동">
+      <a id="yt-watch-link" href="https://www.youtube.com/@lhsginc.2784" target="_blank" rel="noopener noreferrer">LHSG YouTube</a>
+      <a href="/">홈페이지</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="eyebrow">Higgsfield · HappyWan 20s 5-Cut One-Shot Recipe</div>
+  <h1>편집 없이 단 1번에 뽑은 20초 5컷 한국어 쇼츠(「우산 하나」) 원본 프롬프트</h1>
+  <p class="lead">
+    참조 이미지 0장, 프롬프트 1회 입력만으로 한국어 4문장 대사·음절 립싱크·5개 하드컷 전환(오차 +1프레임/0.04초)·빗소리와 17초 우산 펼침 폴리 효과음을 한 번에 생성한 실증 프롬프트 전문입니다. 인물 이름·장소·대사 4줄만 바꿔 바로 응용할 수 있습니다.
+  </p>
+
+  <section class="spec-grid" aria-label="실제 생성 세팅 및 실측 결과">
+    <div class="spec-card">
+      <div class="spec-label">MODEL &amp; SETTING</div>
+      <div class="spec-value">표준 Happy Wan</div>
+      <div class="spec-sub">9:16 · 1080p · 20s · Audio ON · 참조 0장</div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-label">CREDITS SPENT</div>
+      <div class="spec-value">105.0 HFC (정가 135)</div>
+      <div class="spec-sub">초당 5.25 HFC (Seedance 2.5 대비 약 1/3)</div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-label">HARD-CUT ACCURACY</div>
+      <div class="spec-value">+0.04초 (단 1프레임)</div>
+      <div class="spec-sub">4.04s · 8.54s · 13.04s · 17.04s 정확 분할</div>
+    </div>
+    <div class="spec-card">
+      <div class="spec-label">FRAME &amp; AUDIO</div>
+      <div class="spec-value">24fps CFR (481/481 고유)</div>
+      <div class="spec-sub">48kHz 스테레오 · BGM 혼입 0%</div>
+    </div>
+  </section>
+
+  <section class="prompt-panel" aria-labelledby="prompt-heading">
+    <div class="prompt-toolbar">
+      <div>
+        <strong id="prompt-heading" style="font-size:0.95rem;">원본 프롬프트 전문 (English Structure + 한국어 대사 원문)</strong>
+        <div class="prompt-meta">4,738 bytes · 5 Shots · 180° Axis &amp; Single-Prop Lock</div>
+      </div>
+      <span class="copy">
+        <button type="button" class="copy-button" command="--copy" commandfor="full-prompt">
+          <span class="icon-copy" aria-hidden="true">📋</span>
+          <span class="icon-check" aria-hidden="true">✓</span>
+          <span>프롬프트 전체 복사</span>
+        </button>
+        <span class="tip" role="status"></span>
+      </span>
+    </div>
+    <pre class="prompt-code"><code id="full-prompt">FORMAT: Vertical 9:16, 1080p Full HD, 24fps, 20-second realistic live-action Korean urban romance micro-drama. Single continuous color grade and rainy evening atmosphere across exactly 5 shots with crisp HARD CUTS between every shot (no dissolves, no fades, no split-screen, no slow motion).
+
+CAMERA &amp; LENS: Cinema handheld camera with subtle natural breathing motion, shooting strictly from the asphalt alley side toward the convenience store awning so the 180-degree eyeline axis never crosses. Prime lenses locked per shot: 35mm for two-shots, 50mm for over-the-shoulder medium close-up, 85mm shallow depth-of-field for facial close-ups. Natural skin texture, wet fabric detail, soft oval bokeh from streetlamps and raindrops.
+
+SPACE &amp; 180-DEGREE BLOCKING LOCK: Narrow dry spot beneath a Korean convenience store awning on a rainy Seoul evening. Warm white convenience-store window light glows from screen-left; dark wet asphalt alley and falling rain fill screen-right. Throughout all 5 shots, Jihun stands on SCREEN-LEFT facing right, and Seoyeon stands on SCREEN-RIGHT facing left.
+
+CHARACTERS &amp; VOICES:
+- Jihun (27, Korean office worker, screen-left): Neat short black hair with natural fringe, dark charcoal trench coat over a white dress shirt and navy tie; left coat shoulder already slightly damp from rain. Holds exactly ONE folded long black umbrella in his right hand. Calm, warm mid-low Seoul Korean male voice.
+- Seoyeon (27, Korean office worker, screen-right): Straight dark-brown hair past her shoulders, beige tailored jacket over a pale sky-blue blouse, holding a black leather tote bag against her chest with her left arm, no umbrella. Clear, natural mid-pitch Seoul Korean female voice.
+
+LANGUAGE &amp; LIP-SYNC: Native standard Seoul Korean dialogue only. Lip movements synchronize syllable-by-syllable with each line. Each line is spoken once by its assigned character; the non-speaking character keeps lips closed and reacts with eyes and subtle posture.
+
+SHOT 1 [0.0s–4.0s] 35mm medium two-shot under the convenience store awning. Jihun stands at left third holding his folded black umbrella; Seoyeon stands at right third looking out at the downpour. Seoyeon extends her right palm briefly past the awning edge to feel the rain, pulls her hand back, and murmurs to herself in casual Korean:
+Seoyeon (Korean, light sigh, falling ending): "비 진짜 갑자기 오네… 우산 안 챙겼는데."
+At screen-left, Jihun glances quietly toward her profile.
+
+SHOT 2 [4.0s–8.5s] HARD CUT. 50mm over-the-shoulder medium close-up favoring Jihun at left third; Seoyeon's blurred beige shoulder frames the right edge. Jihun adjusts his grip on the handle of the folded black umbrella and extends it halfway between them toward her, speaking politely:
+Jihun (Korean, calm and polite honorifics): "이거 쓰고 가세요. 전 바로 앞이 집이라서요."
+He holds the umbrella offered between them.
+
+SHOT 3 [8.5s–13.0s] HARD CUT. 85mm close-up on Seoyeon at right third facing left; Jihun's blurred dark shoulder and the offered umbrella handle sit at the left edge. Her eyes flick from the umbrella up to Jihun's damp left coat shoulder, catching his lie, and a teasing warm smile curves her eyes:
+Seoyeon (Korean, playful clarity on the first word, gentle smiling rise): "거짓말. 아까 지하철역 쪽에서 뛰어오셨잖아요."
+
+SHOT 4 [13.0s–17.0s] HARD CUT. 85mm close-up on Jihun at left third facing right, warm window light catching his eyes and slightly flushed ear tip. Caught out, he lowers his gaze for half a beat with a small sheepish smile, then looks straight back at her eyes and asks sincerely:
+Jihun (Korean, brief breath, gentle inviting rise at the end): "그럼 역까지만 같이 쓰고 갈래요?"
+
+SHOT 5 [17.0s–20.0s] HARD CUT. 35mm medium two-shot from the wet alley. Jihun pops open the single black umbrella overhead, tilts it slightly toward Seoyeon on the right to shield her shoulder, and Seoyeon presses her lips together holding back a smile as she steps close under the umbrella beside him. Together they take two unhurried steps out into the rain-lit alley before a clean hard cut at 20.0s.
+
+CONTINUITY &amp; PROP LOCK: Exactly two main characters and exactly ONE black umbrella (folded in Shots 1–4, opened overhead only in Shot 5; never duplicated). Clothing, hair, and left/right screen positions remain identical across all 5 cuts.
+
+AUDIO: Only the four Korean dialogue lines above plus realistic quiet rain hitting pavement and awning, the crisp snap of the umbrella fabric opening at 17s, subtle clothing rustle, and footsteps on wet asphalt. Strictly NO music, NO BGM, NO instrumental score, NO narrator, NO subtitles, NO on-screen text, NO logos or watermarks.</code></pre>
+  </section>
+
+  <section class="section-card">
+    <h2>양산형 클립과 영화 같은 쇼츠를 가르는 3대 잠금 공식</h2>
+    <ol class="rules-list">
+      <li><strong>감정 단어 대신 ‘몸의 반응과 시선 이동’ 지시:</strong> <code>설레는 남녀</code>처럼 결과 감정을 적지 않고, <code>Her eyes flick from the umbrella up to Jihun's damp left coat shoulder, catching his lie</code>(우산에서 이미 젖은 왼쪽 어깨로 시선이 올라가며 거짓말을 눈치챈다)처럼 카메라가 찍을 수 있는 물리적 행동을 적습니다.</li>
+      <li><strong>180도 시선축 + 단일 소품 상태 잠금:</strong> 남자는 <code>SCREEN-LEFT facing right</code>, 여자는 <code>SCREEN-RIGHT facing left</code>로 못 박고, 검은 장우산 1개가 <code>Shots 1–4 접힘 → Shot 5 펼침</code>으로만 변하도록 명시해 다중 컷에서 흔히 터지는 좌우 반전과 우산 복제 버그를 차단합니다.</li>
+      <li><strong>초 단위 하드컷 + BGM 완전 금지:</strong> <code>[0.0s–4.0s]</code>, <code>[4.0s–8.5s] HARD CUT</code>처럼 초 단위 타임코드와 렌즈 미리수(<code>35mm / 50mm / 85mm</code>)를 지정하고, <code>Strictly NO music, NO BGM</code>으로 음악을 빼야 배우의 반 박자 한숨과 17초 우산 천이 펴지는 폴리 사운드가 살아납니다.</li>
+    </ol>
+  </section>
+
+  <section class="trap-box">
+    <h2>실전 주의점 — 배경 간판 ‘가짜 한글’ 해결법 2가지</h2>
+    <p style="margin-block:0.4rem 0.65rem;">
+      프롬프트 마지막의 <code>NO subtitles, NO on-screen text</code>는 화면 자막·워터마크만 막아 줄 뿐, 참조 이미지 없이 텍스트만으로 한국 거리를 생성하면 와이드 컷 상단 편의점 간판에 읽을 수 없는 유사 한글이 합성될 수 있습니다.
+    </p>
+    <ul class="rules-list" style="margin-block-start:0;">
+      <li><strong>방법 A (생성 전):</strong> 간판 글자를 미리 정리한 장소 기준 이미지를 HappyWan의 Reference 탭에 1장 넣어 배경을 고정합니다(최대 70개 참조 지원).</li>
+      <li><strong>방법 B (편집 시 · 추가 크레딧 0원):</strong> 세로 쇼츠 상단 영역에 후킹 제목 바(타이틀 헤더)를 얹어 가짜 한글 간판을 자연스럽게 가리면서 초반 시선 고정 효과를 동시에 얻습니다.</li>
+    </ul>
+  </section>
+
+  <section class="section-card">
+    <h2>FFmpeg 프레임 단위 실측 데이터</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>구간</th>
+            <th>프롬프트 지정</th>
+            <th>실제 하드컷 검출 (scdet)</th>
+            <th>오차</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>SHOT 1 → SHOT 2</td>
+            <td>4.00s</td>
+            <td>4.04s (#97 프레임)</td>
+            <td>+0.04s (+1프레임)</td>
+          </tr>
+          <tr>
+            <td>SHOT 2 → SHOT 3</td>
+            <td>8.50s</td>
+            <td>8.54s (#205 프레임)</td>
+            <td>+0.04s (+1프레임)</td>
+          </tr>
+          <tr>
+            <td>SHOT 3 → SHOT 4</td>
+            <td>13.00s</td>
+            <td>13.04s (#313 프레임)</td>
+            <td>+0.04s (+1프레임)</td>
+          </tr>
+          <tr>
+            <td>SHOT 4 → SHOT 5</td>
+            <td>17.00s</td>
+            <td>17.04s (#409 프레임)</td>
+            <td>+0.04s (+1프레임)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>© LHSG ((주)엘에이치에스지) · <a href="https://www.lhsg.co.kr/">www.lhsg.co.kr</a></div>
+</footer>
+
+<script>
+(() => {
+  const timers = new WeakMap();
+  let lastMessage = '';
+
+  function legacyCopy(text) {
+    const previousFocus = document.activeElement;
+    const field = Object.assign(document.createElement('textarea'), { value: text });
+    field.setAttribute('readonly', '');
+    field.style.cssText = 'position:fixed;inset-block-start:0;opacity:0';
+    document.body.append(field);
+    field.select();
+    try {
+      return document.execCommand('copy');
+    } finally {
+      field.remove();
+      previousFocus?.focus({ preventScroll: true });
+    }
+  }
+
+  function report(button, ok) {
+    const tip = button.nextElementSibling;
+    clearTimeout(timers.get(button));
+    button.removeAttribute('data-copied');
+    button.removeAttribute('data-failed');
+    let message = ok ? '복사 완료!' : '복사 실패';
+    if (message === lastMessage) message += '\u00A0';
+    lastMessage = message;
+    if (tip) tip.textContent = '';
+    void button.offsetWidth;
+    button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+    if (tip) requestAnimationFrame(() => { tip.textContent = message; });
+    timers.set(button, setTimeout(() => {
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-failed');
+      if (tip) tip.textContent = '';
+    }, 2200));
+  }
+
+  async function copy(button, target) {
+    const text = target.matches('input, textarea') ? target.value : target.innerText.trim();
+    if (!text) return;
+    try {
+      await navigator.clipboard.writeText(text);
+      report(button, true);
+    } catch {
+      report(button, legacyCopy(text));
+    }
+  }
+
+  if ('CommandEvent' in window) {
+    document.addEventListener('command', (event) => {
+      if (event.command && event.command.startsWith('--copy')) {
+        copy(event.source, event.target);
+      }
+    }, true);
+  } else {
+    document.addEventListener('click', (event) => {
+      if (event.defaultPrevented) return;
+      const button = event.target.closest('button[command^="--copy"]');
+      if (!button) return;
+      const target = document.getElementById(button.getAttribute('commandfor'));
+      if (target) copy(button, target);
+    });
+  }
+})();
+</script>
+</body>
+</html>
