@@ -4,7 +4,7 @@
 >
 > LHSG Inc. is an AI transformation (AX) company, founded in 2008. AI agents do the work and people sign off. It builds agentic systems, SaaS, games, and content.
 
-이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-11-23. The same facts follow in Korean, then in English.
+이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-12-09. The same facts follow in Korean, then in English.
 
 **회사**
 
@@ -41,7 +41,7 @@
 - Goal Drift Control (목표 이탈 제어): AI가 일하는 동안 처음 정한 목표와 완료 조건을 원장에 남기고, 도구 호출과 완료 선언을 승인·근거 기록과 대조합니다.
 - Recursive Harness Self-Improvement (하네스의 재귀적 자기 개선 (RSI)): 에이전트가 자기 하네스의 수정안을 제안하고, 선택과 최종 평가를 분리해 실제 개발 과제에서 나아지는지 확인하는 실험입니다.
 - Spec-Driven Agentic Development (명세 기반 에이전틱 소프트웨어 개발): 기획과 디자인, 구현 뒤의 검토를 하나의 기록으로 잇습니다. 요구와 범위를 적어 두고, 만든 화면을 그 요구와 대조하고 측정합니다.
-- Agentic Game Development (에이전틱 게임 개발): 게임 개발의 턴마다 요청과 변경에 맞는 검사를 고르고 결과를 다음 턴에 넘깁니다. Unity 조명 비교, 실행 중인 UI 조회와 입력, 화면 캡처를 합니다.
+- Agentic Game Development (에이전틱 게임 개발): 게임 개발의 턴마다 요청과 변경에 맞는 검사를 고르고 결과를 다음 턴에 넘깁니다. 게임 엔진의 조명 비교, 실행 중인 UI 조회와 입력, 화면 캡처를 합니다.
 - Agentic Marketing (에이전틱 마케팅): 타깃·포지셔닝·채널·캠페인 기획, 홍보 문구와 콘텐츠 제작, 게시 일정과 성과 분석을 에이전트와 함께 진행합니다.
 
 **만든 것: 제품**
@@ -91,7 +91,7 @@
 - Goal Drift Control (Keeping long-running agents on the original goal): Keeps the original goal and completion criteria in a ledger while AI works, and checks tool calls and completion claims against approvals and evidence.
 - Recursive Harness Self-Improvement (RSI at the harness level): An experiment in which the agent proposes changes to its own harness, with selection and final evaluation kept separate, to see whether real development tasks improve.
 - Spec-Driven Agentic Development (Software development on an AI-native SDLC): Connects planning, design, and post-build review through one record. Requirements and scope are written down, and the screens that get built are checked and measured against them.
-- Agentic Game Development (Game development with agents in the loop): On every turn of game development, picks the checks that fit the request and the change, and passes the results to the next turn. Compares Unity lighting, inspects and drives the running UI, and captures the screen.
+- Agentic Game Development (Game development with agents in the loop): On every turn of game development, picks the checks that fit the request and the change, and passes the results to the next turn. Compares lighting in the game engine, inspects and drives the running UI, and captures the screen.
 - Agentic Marketing (Marketing run with agents): Plans targeting, positioning, channels, and campaigns, produces copy and content, and tracks posting schedules and results, together with agents.
 
 **What LHSG has built: products**
