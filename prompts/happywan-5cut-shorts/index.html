@@ -163,6 +163,64 @@ h1 {
   margin-block-start: 0.15rem;
 }
 
+.raw-showcase {
+  display: grid;
+  grid-template-columns: minmax(250px, 310px) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1.35rem;
+  margin-block-end: 2rem;
+}
+@media (max-width: 720px) {
+  .raw-showcase { grid-template-columns: 1fr; }
+}
+.raw-video-wrap {
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0B0E14;
+  aspect-ratio: 9 / 16;
+  max-inline-size: 310px;
+  margin-inline: auto;
+  inline-size: 100%;
+  box-shadow: 0 12px 28px rgba(17, 19, 24, 0.16);
+}
+.raw-video-wrap video {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-block-start: 1.1rem;
+}
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.62rem 1.05rem;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 0.92rem;
+  text-decoration: none;
+  border: 1px solid var(--line);
+  background: var(--bg);
+}
+.btn-link.primary {
+  background: var(--accent);
+  color: #FFFFFF;
+  border-color: var(--accent);
+}
+.btn-link.primary:hover {
+  background: #1B39CC;
+  color: #FFFFFF;
+}
+
 .prompt-panel {
   background: var(--code-bg);
   color: var(--code-fg);
@@ -358,6 +416,32 @@ footer {
       <div class="spec-label">FRAME &amp; AUDIO</div>
       <div class="spec-value">24fps CFR (481/481 고유)</div>
       <div class="spec-sub">48kHz 스테레오 · BGM 혼입 0%</div>
+    </div>
+  </section>
+
+  <section class="raw-showcase" aria-labelledby="raw-video-heading">
+    <div class="raw-video-wrap">
+      <video controls playsinline preload="metadata" poster="./umbrella-poster.jpg">
+        <source src="./umbrella-raw-20s.mp4" type="video/mp4">
+        브라우저가 HTML5 동영상을 지원하지 않습니다.
+      </video>
+    </div>
+    <div>
+      <div class="eyebrow" style="margin-block-end:0.35rem;">Unedited Raw Output · 20.0s 5-Cut One-Shot</div>
+      <h2 id="raw-video-heading" style="font-size:1.4rem;">무편집 20초 원본 결과물 (「우산 하나」) 바로 재생</h2>
+      <p style="color:var(--muted);margin-block:0.5rem 0.85rem;">
+        아래 프롬프트 단 1회 입력(참조 이미지 0장 · 105 HFC)으로 생성된 <strong>100% 무편집 원본 MP4</strong>입니다. 4.04초·8.54초·13.04초·17.04초 하드컷 전환과 한국어 대사 4문장 립싱크, 17.6초 우산 펼침 폴리 효과음까지 한 번에 생성되었습니다.
+      </p>
+      <ul class="rules-list" style="margin-block:0;font-size:0.93rem;">
+        <li><strong>컷 1 (0.0~4.04s):</strong> 35mm 처마 밑 투샷 — “비 진짜 갑자기 오네… 우산 안 챙겼는데.”</li>
+        <li><strong>컷 2 (4.04~8.54s):</strong> 50mm 어깨너머 — “이거 쓰고 가세요. 전 바로 앞이 집이라서요.”</li>
+        <li><strong>컷 3 (8.54~13.04s):</strong> 85mm 서연 클로즈업 — “거짓말. 아까 지하철역 쪽에서 뛰어오셨잖아요.”</li>
+        <li><strong>컷 4~5 (13.04~20.0s):</strong> 85mm 지훈 반박자 호흡 → 17.6초 우산 펼침 폴리 &amp; 동행 엔딩</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn-link primary" href="https://www.youtube.com/watch?v=rPRy_q1oa2U" target="_blank" rel="noopener noreferrer">▶ 4분 풀버전 유튜브 해설 보기</a>
+        <a class="btn-link" href="https://www.youtube.com/shorts/VBK1qhadS_o" target="_blank" rel="noopener noreferrer">📱 57초 요약 쇼츠 보기</a>
+      </div>
     </div>
   </section>
 
