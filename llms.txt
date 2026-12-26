@@ -1,115 +1,91 @@
 # LHSG ((주)엘에이치에스지, LHSG Inc.)
 
-> LHSG((주)엘에이치에스지)는 AI 에이전트가 일하고 사람이 승인하는 체계를 직접 만들어 쓰는 AX(AI 전환) 회사입니다. Agentic System, SaaS, 게임, 콘텐츠를 만듭니다. 2008년 설립.
+> LHSG((주)엘에이치에스지)는 말로 시작한 생각을 소프트웨어와 AI 에이전트, 게임으로 만듭니다. 소프트웨어 개발과 개발 컨설팅, AX(AI 전환) 도입과 구축, 게임·콘텐츠 제작을 맡습니다. 2008년 설립.
 >
-> LHSG Inc. is an AI transformation (AX) company, founded in 2008. AI agents do the work and people sign off. It builds agentic systems, SaaS, games, and content.
+> LHSG Inc. turns ideas that start as words into software, AI agents, and games. We take on software development, consulting, AX (AI transformation), and game and content production. Founded in 2008.
 
-이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-12-09. The same facts follow in Korean, then in English.
+이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-12-26. The same facts follow in Korean, then in English.
 
 **회사**
 
 - 이름: LHSG, (주)엘에이치에스지 (LHSG Inc.)
 - 설립: 2008년
-- 하는 일: AX(AI 전환) · Agentic System, SaaS, 게임, 콘텐츠
-- 소개: LHSG는 AI 에이전트가 일하고 사람이 승인하는 체계를 직접 만들어 쓰는 회사입니다. 같은 방식으로 일하려는 조직과 함께, 어디까지 맡기고 어떻게 확인할지부터 정합니다.
-- 걸어온 길: 클라우드 스토리지와 빅데이터 플랫폼에서 시작해 방송·통신 셋톱박스와 스마트 TV 화면, 모바일 앱, 기업 시스템을 만들어 왔습니다. 기술이 바뀔 때마다 직접 만들어 보며 익혔고, 지금은 AI 에이전트와 함께 일합니다.
-- 연혁: 2008 법인 설립 · 신기술보육사업 선정; 2009 실험실창업지원사업 대상(중소기업청장상) · 벤처기업 인증; 2010 중소기업 기술혁신창업과제 선정
-- 분야: Smart STB, Mobile, Enterprise App, Cloud, XR, Metaverse
-- 함께 일한 곳: LG CNS, C&M, 강원방송, 금강방송, 한강방송, TV Storm, RealNetworks, 로엔, 한국자산관리공사, SK브로드밴드, 아크릴
+- 소개: LHSG는 말로 시작한 생각을 소프트웨어와 AI 에이전트, 게임으로 만듭니다.
+- 연혁 2008: 법인 설립. 신기술보육사업 선정. 클라우드 스토리지와 빅데이터 플랫폼으로 시작
+- 연혁 2009: 실험실창업지원사업 대상(중소기업청장상). 벤처기업 인증
+- 연혁 2010: 중소기업 기술혁신창업과제 선정. 모바일 앱 개발
+- 연혁 2010~2019: 방송사와 통신사의 셋톱박스, 스마트 TV 화면 개발
+- 연혁 지금: AI 에이전트 작업 체계와 게임 11종, 웹툰과 소설, 창작 도구 네 가지를 직접 만들고 운영. 체험판과 시제품, 베타를 포함한 수
+- 함께 일한 곳: LG CNS, SK브로드밴드, 한국자산관리공사, C&M(현 딜라이브), 로엔(현 카카오엔터테인먼트), 강원방송, 금강방송, 한강방송, RealNetworks, TV Storm, 아크릴
 - 문의: contact.lhsg@gmail.com (메일로만 받습니다)
 
-**일하는 방식: 일은 에이전트가, 승인은 사람이**
+**맡기는 일**
 
-- 작업 하나는 여섯 단계를 지납니다. 사람의 승인이 필요한 곳은 시작하기 전과 적용하기 전, 두 곳입니다.
-- 1. 계획 (에이전트): 무엇을 어떻게 바꿀지 계획서로 씁니다.
-- 2. 범위 승인 (사람): 계획을 읽고 맡길 범위를 승인합니다.
-- 3. 실행 (에이전트): 원본과 분리된 환경에서 작업합니다.
-- 4. 검증 (에이전트): 테스트와 실제 화면으로 확인하고, 다른 에이전트가 검토합니다.
-- 5. 적용 승인 (사람): 결과와 근거를 보고 적용을 승인합니다.
-- 6. 기록 (에이전트): 한 일과 확인하지 못한 것을 남깁니다.
+- 소프트웨어 개발 (만들 것은 정해졌는데 만들 팀이 없을 때): 웹 서비스, 모바일 앱, 기업 시스템, TV와 셋톱박스 화면을 기획부터 출시와 운영까지 만듭니다.
+- 개발 컨설팅 (시작하기 전에 방향과 범위를 확인하고 싶을 때): 무엇을 어떤 기술로 어디까지 만들지 함께 정합니다. 이미 있는 시스템은 살펴보고 고칠 순서를 정리합니다.
+- AX 도입과 구축 (AI 도구는 쓰고 있지만 일하는 방식은 그대로일 때): AX는 AI에 맞게 일하는 방식을 바꾸는 일입니다. 어떤 업무를 AI 에이전트에게 맡길지 고르고, 결과를 확인하고 승인하는 흐름까지 만듭니다.
+- 게임·콘텐츠 제작 (기획이나 원작은 있는데 만들 손이 부족할 때): 웹·모바일·PC 게임과 XR, 만화, 소설, 음악, 영상을 만듭니다. 공동 제작도 합니다.
 
-**에이전트에게 맡길 수 있는 일**
+**직접 만들어 쓰는 AI 에이전트 작업 체계**
 
-- 에이전트에게 무엇이든 맡기지는 않습니다. 결과가 맞는지 확인할 방법이 있는 일이 먼저입니다. 아래 세 가지가 그런 일입니다.
-- 개발: 계획서를 쓰고, 원본과 분리된 환경에서 구현합니다. 확인하는 방법: 테스트와 실제 화면으로 확인합니다.
-- QA: 테스트를 실행하고 직접 플레이해 봅니다. 확인하는 방법: 체크리스트로 점검합니다.
-- 리뷰: 다른 에이전트가 만든 변경을 검토합니다. 확인하는 방법: 검토한 근거를 남깁니다.
+- 개발과 게임 제작, 마케팅에 직접 만들어 쓰는 작업 체계입니다. AI 도입을 도울 때도 이 경험에서 시작합니다.
+- Goal Drift Control: 처음 목표를 지키게 합니다. 처음 정한 목표와 완료 조건을 적어 두고, AI가 한 일과 “끝났다”는 말을 그 기록과 맞춰 봅니다.
+- Spec-Driven Agentic Development: 요구한 대로 만듭니다. 요구와 범위를 먼저 적고, 만든 화면을 그 요구와 하나씩 대조합니다.
+- Agentic Game Development: 게임을 바꿀 때마다 검사합니다. 바뀐 것에 맞는 검사를 골라 실행하고, 결과를 다음 작업에 넘깁니다.
+- Agentic Marketing: 홍보를 이어 갑니다. 기획부터 문구와 콘텐츠 제작, 게시 일정, 성과 분석까지 에이전트와 함께 합니다.
+- Recursive Harness Self-Improvement: 일하는 방식을 고쳐 봅니다 (실험 중). 에이전트가 자기 작업 방식의 수정안을 내고, 실제 과제에서 나아지는지 따로 확인합니다.
 
-**만든 것: Agentic System**
+**일하는 방식**
 
-- 일을 맡는 에이전트, 에이전트를 감싸는 하네스, 사람이 승인하는 지점을 하나로 묶은 시스템입니다. 위의 여섯 단계가 이 안에서 돌아갑니다.
-- Goal Drift Control (목표 이탈 제어): AI가 일하는 동안 처음 정한 목표와 완료 조건을 원장에 남기고, 도구 호출과 완료 선언을 승인·근거 기록과 대조합니다.
-- Recursive Harness Self-Improvement (하네스의 재귀적 자기 개선 (RSI)): 에이전트가 자기 하네스의 수정안을 제안하고, 선택과 최종 평가를 분리해 실제 개발 과제에서 나아지는지 확인하는 실험입니다.
-- Spec-Driven Agentic Development (명세 기반 에이전틱 소프트웨어 개발): 기획과 디자인, 구현 뒤의 검토를 하나의 기록으로 잇습니다. 요구와 범위를 적어 두고, 만든 화면을 그 요구와 대조하고 측정합니다.
-- Agentic Game Development (에이전틱 게임 개발): 게임 개발의 턴마다 요청과 변경에 맞는 검사를 고르고 결과를 다음 턴에 넘깁니다. 게임 엔진의 조명 비교, 실행 중인 UI 조회와 입력, 화면 캡처를 합니다.
-- Agentic Marketing (에이전틱 마케팅): 타깃·포지셔닝·채널·캠페인 기획, 홍보 문구와 콘텐츠 제작, 게시 일정과 성과 분석을 에이전트와 함께 진행합니다.
-
-**만든 것: 제품**
-
-- SaaS (웹 서비스): 웹 서비스를 기획부터 운영까지 에이전트와 함께 만듭니다.
-- 게임 (AI 네이티브 게임): AI가 제작을 돕는 데 그치지 않고 게임의 핵심 장치가 됩니다. 등장인물이 스스로 판단하고 움직입니다.
-- 콘텐츠 (캐릭터 · 음성 · 글 · 노래 · 음악 · 동영상 · 만화): 캐릭터 원화와 움직임, 음성, 글쓰기, 노래와 음악, 동영상, 만화에 AI를 씁니다. 창작자가 원고와 설정을 관리하는 도구도 만듭니다.
-
-**자주 묻는 질문**
-
-- AX가 무엇인가요? AI Transformation(AI 전환)을 줄인 말입니다. AI 도구를 나눠 주는 것으로 끝내지 않고, 무엇을 맡길지, 결과를 어떻게 확인할지, 누가 책임질지를 AI와 함께 일하는 방식에 맞게 다시 정하는 일입니다.
-- 에이전트가 틀리면 어떻게 되나요? 틀릴 수 있다고 보고 흐름을 짭니다. 작업은 원본과 분리된 환경에서 하고, 검증을 통과하지 못한 결과는 적용하지 않으며, 적용하기 전에 사람이 승인합니다.
-- Agentic System은 무엇인가요? AI 에이전트가 일을 맡아 끝까지 해내도록 만든 시스템입니다. 일을 맡는 에이전트와, 에이전트가 무엇을 알고 무엇을 해도 되는지, 일이 어떤 순서로 흐르고 결과를 어떻게 확인하는지를 정하는 하네스로 이루어집니다.
+- 1. 이야기 듣기: 무엇이 필요한지, 지금 어떤 상태인지 듣습니다.
+- 2. 계획서: 무엇을 어디까지 만들지, 어떻게 확인할지 적습니다.
+- 3. 범위 확인 (고객이 결정합니다): 계획서를 읽고 맡길 범위를 정합니다.
+- 4. 만들기: AI 에이전트와 사람이 함께 만들고, 테스트와 실제 화면으로 확인합니다.
+- 5. 결과 확인 (고객이 결정합니다): 결과와 확인한 근거를 보고 받을지 정합니다.
+- 6. 기록: 한 일과 확인하지 못한 것을 남깁니다.
 
 **Company (English)**
 
 - Name: LHSG, LHSG Inc. ((주)엘에이치에스지), a software company in South Korea
 - Founded: 2008
-- What it does: AI transformation (AX) · Agentic systems, SaaS, games, content
-- About: LHSG builds and runs systems where AI agents do the work and people approve it. With organizations that want to work the same way, we start by deciding what to hand over and how to check it.
-- Background: We started with cloud storage and a big data platform, then built set-top box and smart TV interfaces for broadcasting and telecom, mobile apps, and enterprise systems. Each time the technology changed, we learned it by building. Today we work with AI agents.
-- History: 2008 Incorporated · Selected for a new-technology incubation program; 2009 Grand prize, lab start-up support program (SMBA Administrator's Award) · Certified venture company; 2010 Selected for an SME technology innovation start-up project
-- Fields: Smart STB, Mobile, Enterprise App, Cloud, XR, Metaverse
-- Organizations it has worked with: LG CNS, C&M, Gangwon Broadcasting, Geumgang Broadcasting, Hangang Broadcasting, TV Storm, RealNetworks, LOEN, Korea Asset Management Corporation, SK Broadband, Acryl
+- About: LHSG turns ideas that start as words into software, AI agents, and games.
+- History 2008: Incorporated. Selected for a new-technology incubation program. Started with cloud storage and a big data platform
+- History 2009: Grand prize, lab startup support program (SMBA Administrator’s Award). Certified venture company
+- History 2010: Selected for an SME technology innovation startup project. Mobile app development
+- History 2010–2019: Set-top box and smart TV screens for broadcasters and telecom companies
+- History Now: Building and running our own agentic systems, 11 games, a webtoon and a novel, and four tools for creators. The count includes demos, prototypes, and betas
+- Organizations it has worked with: LG CNS, SK Broadband, Korea Asset Management Corporation, C&M (now D’LIVE), LOEN (now Kakao Entertainment), Gangwon Broadcasting, Geumgang Broadcasting, Hangang Broadcasting, RealNetworks, TV Storm, Acryl
 - Contact: contact.lhsg@gmail.com (email only)
 
-**How it works: agents do the work, people sign off**
+**Services**
 
-- One task moves through six steps. A person signs off at two of them: before the work starts and before it is applied.
-- 1. Plan (Agent): Writes down what will change and how.
-- 2. Scope sign-off (Person): Reads the plan and approves the scope.
-- 3. Build (Agent): Works in an environment separate from the original.
-- 4. Verify (Agent): Checks with tests and on the real screen. Another agent reviews.
-- 5. Apply sign-off (Person): Looks at the result and the evidence, then approves applying it.
-- 6. Record (Agent): Records what was done and what could not be verified.
+- Software development (You know what to build but have no team to build it): Web services, mobile apps, enterprise systems, and TV and set-top box screens, from planning through launch and operation.
+- Development consulting (You want to check the direction and scope before you start): Together we decide what to build, with which technology, and how far to go. If you already have a system, we review it and set the order of fixes.
+- AX adoption and build (Your team uses AI tools, but the way you work has not changed): AX, or AI transformation, means changing how you work to suit AI. We choose which tasks to hand to AI agents and build the flow through to checking and approving the results.
+- Games and content (You have a concept or an original work but not enough hands): Web, mobile, and PC games, XR, comics, novels, music, and video. We also co-produce.
 
-**Work that can be handed to agents**
+**Agentic systems LHSG built and uses**
 
-- We do not hand agents just anything. Work comes first when there is a way to tell whether the result is right. Here are three examples.
-- Development: Writes a plan, then builds in an environment separate from the original. How it is checked: Checked with tests and on the real screen.
-- QA: Runs the tests and plays through the build. How it is checked: Checked against a checklist.
-- Review: Reviews changes made by another agent. How it is checked: The evidence for the review is recorded.
+- We built these systems and use them in our own development, game production, and marketing. When we help you adopt AI, we start from this experience.
+- Goal Drift Control: Keeps the original goal. The goal and completion criteria are written down first. What the AI did, and its claim that it is finished, are checked against that record.
+- Spec-Driven Agentic Development: Builds what was asked. Requirements and scope come first, and each finished screen is compared with them one by one.
+- Agentic Game Development: Tests the game on every change. It picks the checks that fit the change, runs them, and passes the results to the next task.
+- Agentic Marketing: Keeps the marketing going. Agents work with us on planning, copy and content, posting schedules, and reading the results.
+- Recursive Harness Self-Improvement: Improves how it works (experimental). The agent proposes changes to its own way of working, and we check separately whether real tasks get better.
 
-**What LHSG has built: agentic systems**
+**How we work**
 
-- A system that brings together the agents that take on work, the harness around them, and the points where a person signs off. The six steps above run inside it.
-- Goal Drift Control (Keeping long-running agents on the original goal): Keeps the original goal and completion criteria in a ledger while AI works, and checks tool calls and completion claims against approvals and evidence.
-- Recursive Harness Self-Improvement (RSI at the harness level): An experiment in which the agent proposes changes to its own harness, with selection and final evaluation kept separate, to see whether real development tasks improve.
-- Spec-Driven Agentic Development (Software development on an AI-native SDLC): Connects planning, design, and post-build review through one record. Requirements and scope are written down, and the screens that get built are checked and measured against them.
-- Agentic Game Development (Game development with agents in the loop): On every turn of game development, picks the checks that fit the request and the change, and passes the results to the next turn. Compares lighting in the game engine, inspects and drives the running UI, and captures the screen.
-- Agentic Marketing (Marketing run with agents): Plans targeting, positioning, channels, and campaigns, produces copy and content, and tracks posting schedules and results, together with agents.
-
-**What LHSG has built: products**
-
-- SaaS (Web services): We build web services with agents, from planning to operations.
-- Games (AI-native games): AI is a core mechanic, not only a production aid. Characters decide and act on their own.
-- Content (Characters · Voice · Writing · Songs · Music · Video · Comics): We use AI for character art and motion, voice, writing, songs and music, video, and comics. We also build tools for writers to manage manuscripts and settings.
-
-**Questions and answers**
-
-- What is AX? Short for AI transformation. It is more than handing out AI tools: what to delegate, how results are checked, and who is accountable are decided again for working with AI.
-- What happens when an agent gets it wrong? The flow assumes it can. Work happens in an environment separate from the original, results that fail verification are not applied, and a person signs off before anything is applied.
-- What is an agentic system? A system built so that AI agents take on work and carry it through. It is made of agents and a harness, which defines what an agent knows, what it may do, the order work moves in, and how results are checked.
+- 1. Listen: We hear what you need and where things stand.
+- 2. Plan: We write down what to build, how far to go, and how to check it.
+- 3. Scope (You decide): You read the plan and set the scope.
+- 4. Build: AI agents and people build it together and check it with tests and on real screens.
+- 5. Result (You decide): You look at the result and the evidence, then decide whether to accept it.
+- 6. Record: We record what was done and what could not be verified.
 
 ## Pages
 
-- [LHSG 홈페이지 (한국어)](https://www.lhsg.co.kr/): 회사 소개, 일하는 방식, Agentic System, 제품, 문의
-- [LHSG website (English)](https://www.lhsg.co.kr/en/): company, how it works, agentic systems, products, contact
+- [LHSG 홈페이지 (한국어)](https://www.lhsg.co.kr/): 맡기는 일, 에이전트, 일하는 방식, 회사, 문의
+- [LHSG website (English)](https://www.lhsg.co.kr/en/): services, agents, how we work, company, contact
 
 ## Optional
 
