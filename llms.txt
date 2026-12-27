@@ -4,7 +4,7 @@
 >
 > LHSG Inc. turns ideas that start as words into software, AI agents, and games. We take on software development, consulting, AX (AI transformation), and game and content production. Founded in 2008.
 
-이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-12-26. The same facts follow in Korean, then in English.
+이 파일은 https://www.lhsg.co.kr 의 내용을 AI가 읽기 쉽게 요약한 것입니다. 마지막 수정 2026-12-27. The same facts follow in Korean, then in English.
 
 **회사**
 
@@ -17,7 +17,8 @@
 - 연혁 2010~2019: 방송사와 통신사의 셋톱박스, 스마트 TV 화면 개발
 - 연혁 지금: AI 에이전트 작업 체계와 게임 11종, 웹툰과 소설, 창작 도구 네 가지를 직접 만들고 운영. 체험판과 시제품, 베타를 포함한 수
 - 함께 일한 곳: LG CNS, SK브로드밴드, 한국자산관리공사, C&M(현 딜라이브), 로엔(현 카카오엔터테인먼트), 강원방송, 금강방송, 한강방송, RealNetworks, TV Storm, 아크릴
-- 문의: contact.lhsg@gmail.com (메일로만 받습니다)
+- 문의: contact@lhsg.co.kr (메일로만 받습니다)
+- 패밀리 사이트: [UdaWork](https://www.udawork.com/), [ZEMIZI](https://www.zemizi.com/)
 
 **맡기는 일**
 
@@ -55,7 +56,8 @@
 - History 2010–2019: Set-top box and smart TV screens for broadcasters and telecom companies
 - History Now: Building and running our own agentic systems, 11 games, a webtoon and a novel, and four tools for creators. The count includes demos, prototypes, and betas
 - Organizations it has worked with: LG CNS, SK Broadband, Korea Asset Management Corporation, C&M (now D’LIVE), LOEN (now Kakao Entertainment), Gangwon Broadcasting, Geumgang Broadcasting, Hangang Broadcasting, RealNetworks, TV Storm, Acryl
-- Contact: contact.lhsg@gmail.com (email only)
+- Contact: contact@lhsg.co.kr (email only)
+- Family sites: [UdaWork](https://www.udawork.com/), [ZEMIZI](https://www.zemizi.com/)
 
 **Services**
 
