@@ -51,6 +51,29 @@ footer{text-align:center;margin-top:25px;font:12px monospace;color:#61625f}
 <header><h1><img src="/favicon.svg" width="38" height="38" alt="">LHSG</h1><span>OFFICIAL LINKS</span></header>
 <a class="site blue" href="https://www.lhsg.co.kr/"><span class="icon"><img src="/favicon.svg" width="32" height="32" alt=""></span><span>LHSG<small>www.lhsg.co.kr</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
 <a class="site yellow" href="https://www.zemizi.com/"><span class="icon" aria-hidden="true">Z</span><span>ZEMIZI<small>www.zemizi.com</small></span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+<section class="game" id="dead-wave" aria-label="Dead Wave">
+<div class="name"><img src="/links/dead-wave.png" width="46" height="46" alt=""><div><h2>Dead Wave</h2><small>AR Zombie Shooter</small></div></div>
+<div class="social">
+<a href="https://apps.apple.com/app/id1502018736">App Store</a>
+<a href="https://play.google.com/store/apps/details?id=com.lhsg.deadwave">Google Play</a>
+</div>
+</section>
+<script>
+(() => {
+  const tags = new URLSearchParams(location.search).getAll('dw');
+  if (tags.length !== 1 || !['ig', 'tt'].includes(tags[0])) return;
+  const source = tags[0] === 'ig' ? 'instagram' : 'tiktok';
+  const campaign = 'dwprofile' + tags[0];
+  const card = document.getElementById('dead-wave');
+  const [apple, play] = card.querySelectorAll('a');
+  apple.search = new URLSearchParams({pt: '316548', ct: campaign, mt: '8'});
+  const referrer = new URLSearchParams({utm_source: source, utm_medium: 'social', utm_campaign: campaign});
+  const url = new URL(play.href);
+  url.searchParams.set('referrer', referrer.toString());
+  play.href = url.href;
+  document.querySelector('header').after(card);
+})();
+</script>
 <section class="game" aria-label="Shoot-Off: Regression Archer">
 <div class="name"><img src="/links/shoot-off.webp" width="46" height="46" alt=""><div><h2 lang="ko">탈락하면 회귀하는 양궁 신동</h2><small>Shoot-Off: Regression Archer</small></div></div>
 <div class="social">
